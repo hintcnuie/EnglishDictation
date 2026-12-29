@@ -1,0 +1,744 @@
+{
+  "title": "人教PEP英语 四年级上册 单词默写",
+  "subtitle": "听写内容与《英语单词默写_四上_人教PEP》默写纸逐条一致",
+  "source": "chinese-dictation-workbook/_build_english_dictation.py @ 9e3a249",
+  "total": 140,
+  "units": [
+    {
+      "no": 1,
+      "title": "Helping at home",
+      "words": [
+        {
+          "index": 1,
+          "zh": "体育（课）",
+          "en": "PE"
+        },
+        {
+          "index": 2,
+          "zh": "工作；职业",
+          "en": "job"
+        },
+        {
+          "index": 3,
+          "zh": "医生",
+          "en": "doctor"
+        },
+        {
+          "index": 4,
+          "zh": "农场主；农民",
+          "en": "farmer"
+        },
+        {
+          "index": 5,
+          "zh": "护士",
+          "en": "nurse"
+        },
+        {
+          "index": 6,
+          "zh": "公司职员",
+          "en": "office worker"
+        },
+        {
+          "index": 7,
+          "zh": "工厂工人",
+          "en": "factory worker"
+        },
+        {
+          "index": 8,
+          "zh": "忙碌的",
+          "en": "busy"
+        },
+        {
+          "index": 9,
+          "zh": "疲倦的",
+          "en": "tired"
+        },
+        {
+          "index": 10,
+          "zh": "家庭杂务",
+          "en": "chore"
+        },
+        {
+          "index": 11,
+          "zh": "烹饪；煮",
+          "en": "cook"
+        },
+        {
+          "index": 12,
+          "zh": "打扫；干净的",
+          "en": "clean"
+        },
+        {
+          "index": 13,
+          "zh": "房间",
+          "en": "room"
+        },
+        {
+          "index": 14,
+          "zh": "照顾",
+          "en": "look after"
+        },
+        {
+          "index": 15,
+          "zh": "扫",
+          "en": "sweep"
+        },
+        {
+          "index": 16,
+          "zh": "地板；地面",
+          "en": "floor"
+        },
+        {
+          "index": 17,
+          "zh": "在一起；共同",
+          "en": "together"
+        },
+        {
+          "index": 18,
+          "zh": "人；人们",
+          "en": "people"
+        },
+        {
+          "index": 19,
+          "zh": "儿童；小孩",
+          "en": "child（复数 children）"
+        },
+        {
+          "index": 20,
+          "zh": "做一些家务",
+          "en": "do some chores"
+        },
+        {
+          "index": 21,
+          "zh": "打扫房间",
+          "en": "clean the room"
+        },
+        {
+          "index": 22,
+          "zh": "扫地",
+          "en": "sweep the floor"
+        }
+      ]
+    },
+    {
+      "no": 2,
+      "title": "My friends",
+      "words": [
+        {
+          "index": 23,
+          "zh": "他的",
+          "en": "his"
+        },
+        {
+          "index": 24,
+          "zh": "强壮的",
+          "en": "strong"
+        },
+        {
+          "index": 25,
+          "zh": "头发",
+          "en": "hair"
+        },
+        {
+          "index": 26,
+          "zh": "友好的",
+          "en": "kind"
+        },
+        {
+          "index": 27,
+          "zh": "文静的",
+          "en": "quiet"
+        },
+        {
+          "index": 28,
+          "zh": "最好的",
+          "en": "best"
+        },
+        {
+          "index": 29,
+          "zh": "阅读",
+          "en": "read"
+        },
+        {
+          "index": 30,
+          "zh": "中文；中国人；中国的",
+          "en": "Chinese"
+        },
+        {
+          "index": 31,
+          "zh": "玩耍",
+          "en": "play"
+        },
+        {
+          "index": 32,
+          "zh": "游戏",
+          "en": "game"
+        },
+        {
+          "index": 33,
+          "zh": "足球运动",
+          "en": "football"
+        },
+        {
+          "index": 34,
+          "zh": "篮球运动",
+          "en": "basketball"
+        },
+        {
+          "index": 35,
+          "zh": "总是",
+          "en": "always"
+        },
+        {
+          "index": 36,
+          "zh": "踢足球",
+          "en": "play football"
+        },
+        {
+          "index": 37,
+          "zh": "打篮球",
+          "en": "play basketball"
+        },
+        {
+          "index": 38,
+          "zh": "玩游戏",
+          "en": "play games"
+        },
+        {
+          "index": 39,
+          "zh": "最好的朋友",
+          "en": "best friend"
+        },
+        {
+          "index": 40,
+          "zh": "读书",
+          "en": "read books"
+        }
+      ]
+    },
+    {
+      "no": 3,
+      "title": "Places we live in",
+      "words": [
+        {
+          "index": 41,
+          "zh": "下午",
+          "en": "afternoon"
+        },
+        {
+          "index": 42,
+          "zh": "（表示存在或发生）",
+          "en": "there"
+        },
+        {
+          "index": 43,
+          "zh": "游乐场；操场",
+          "en": "playground"
+        },
+        {
+          "index": 44,
+          "zh": "公园",
+          "en": "park"
+        },
+        {
+          "index": 45,
+          "zh": "在……的远端",
+          "en": "over"
+        },
+        {
+          "index": 46,
+          "zh": "医院",
+          "en": "hospital"
+        },
+        {
+          "index": 47,
+          "zh": "商店",
+          "en": "shop"
+        },
+        {
+          "index": 48,
+          "zh": "厕所；卫生间",
+          "en": "toilet"
+        },
+        {
+          "index": 49,
+          "zh": "公共汽车站",
+          "en": "bus stop"
+        },
+        {
+          "index": 50,
+          "zh": "图书馆",
+          "en": "library"
+        },
+        {
+          "index": 51,
+          "zh": "体育运动",
+          "en": "sport"
+        },
+        {
+          "index": 52,
+          "zh": "散步；行走",
+          "en": "walk"
+        },
+        {
+          "index": 53,
+          "zh": "和……一起；带有",
+          "en": "with"
+        },
+        {
+          "index": 54,
+          "zh": "最喜欢的",
+          "en": "favourite"
+        },
+        {
+          "index": 55,
+          "zh": "地方；场所",
+          "en": "place"
+        },
+        {
+          "index": 56,
+          "zh": "照片",
+          "en": "photo"
+        },
+        {
+          "index": 57,
+          "zh": "故事",
+          "en": "story"
+        },
+        {
+          "index": 58,
+          "zh": "购买",
+          "en": "buy"
+        },
+        {
+          "index": 59,
+          "zh": "去公园",
+          "en": "go to the park"
+        },
+        {
+          "index": 60,
+          "zh": "在操场上",
+          "en": "on the playground"
+        },
+        {
+          "index": 61,
+          "zh": "拍照",
+          "en": "take photos"
+        },
+        {
+          "index": 62,
+          "zh": "读故事",
+          "en": "read a story"
+        },
+        {
+          "index": 63,
+          "zh": "在医院附近",
+          "en": "near the hospital"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "title": "Helping in the community",
+      "words": [
+        {
+          "index": 64,
+          "zh": "消防队员",
+          "en": "firefighter"
+        },
+        {
+          "index": 65,
+          "zh": "为什么",
+          "en": "why"
+        },
+        {
+          "index": 66,
+          "zh": "司机",
+          "en": "driver"
+        },
+        {
+          "index": 67,
+          "zh": "清洁工",
+          "en": "cleaner"
+        },
+        {
+          "index": 68,
+          "zh": "厨师",
+          "en": "cook"
+        },
+        {
+          "index": 69,
+          "zh": "快递员",
+          "en": "delivery worker"
+        },
+        {
+          "index": 70,
+          "zh": "重要的",
+          "en": "important"
+        },
+        {
+          "index": 71,
+          "zh": "警察；警员",
+          "en": "police officer"
+        },
+        {
+          "index": 72,
+          "zh": "大量；许多",
+          "en": "a lot of"
+        },
+        {
+          "index": 73,
+          "zh": "那些",
+          "en": "those"
+        },
+        {
+          "index": 74,
+          "zh": "床",
+          "en": "bed"
+        },
+        {
+          "index": 75,
+          "zh": "铺床",
+          "en": "make the bed"
+        },
+        {
+          "index": 76,
+          "zh": "过去的；年纪大的",
+          "en": "old"
+        },
+        {
+          "index": 77,
+          "zh": "讲述；告诉",
+          "en": "tell"
+        },
+        {
+          "index": 78,
+          "zh": "每人",
+          "en": "everyone"
+        },
+        {
+          "index": 79,
+          "zh": "志愿者",
+          "en": "volunteer"
+        },
+        {
+          "index": 80,
+          "zh": "太太；夫人",
+          "en": "Mrs"
+        },
+        {
+          "index": 81,
+          "zh": "帮助社区",
+          "en": "help the community"
+        },
+        {
+          "index": 82,
+          "zh": "打扫房间",
+          "en": "clean the room"
+        },
+        {
+          "index": 83,
+          "zh": "送食物",
+          "en": "give food"
+        },
+        {
+          "index": 84,
+          "zh": "一起工作",
+          "en": "work together"
+        },
+        {
+          "index": 85,
+          "zh": "帮助老人",
+          "en": "help old people"
+        },
+        {
+          "index": 86,
+          "zh": "打扫街道",
+          "en": "clean the street"
+        },
+        {
+          "index": 87,
+          "zh": "许多人",
+          "en": "many people"
+        },
+        {
+          "index": 88,
+          "zh": "在社区",
+          "en": "in the community"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "title": "The weather and us",
+      "words": [
+        {
+          "index": 89,
+          "zh": "说话；发言",
+          "en": "speak"
+        },
+        {
+          "index": 90,
+          "zh": "天气",
+          "en": "weather"
+        },
+        {
+          "index": 91,
+          "zh": "阳光充足的",
+          "en": "sunny"
+        },
+        {
+          "index": 92,
+          "zh": "热的",
+          "en": "hot"
+        },
+        {
+          "index": 93,
+          "zh": "令人不快的；坏的",
+          "en": "bad"
+        },
+        {
+          "index": 94,
+          "zh": "冷的",
+          "en": "cold"
+        },
+        {
+          "index": 95,
+          "zh": "多风的",
+          "en": "windy"
+        },
+        {
+          "index": 96,
+          "zh": "多云的",
+          "en": "cloudy"
+        },
+        {
+          "index": 97,
+          "zh": "阴雨的",
+          "en": "rainy"
+        },
+        {
+          "index": 98,
+          "zh": "多雪的",
+          "en": "snowy"
+        },
+        {
+          "index": 99,
+          "zh": "凉爽的",
+          "en": "cool"
+        },
+        {
+          "index": 100,
+          "zh": "温暖的",
+          "en": "warm"
+        },
+        {
+          "index": 101,
+          "zh": "在明天",
+          "en": "tomorrow"
+        },
+        {
+          "index": 102,
+          "zh": "下雨；雨",
+          "en": "rain"
+        },
+        {
+          "index": 103,
+          "zh": "关闭的",
+          "en": "closed"
+        },
+        {
+          "index": 104,
+          "zh": "电影",
+          "en": "film"
+        },
+        {
+          "index": 105,
+          "zh": "想法；主意",
+          "en": "idea"
+        },
+        {
+          "index": 106,
+          "zh": "操纵（飞行器等）；飞",
+          "en": "fly"
+        },
+        {
+          "index": 107,
+          "zh": "风筝",
+          "en": "kite"
+        },
+        {
+          "index": 108,
+          "zh": "雪人",
+          "en": "snowman"
+        },
+        {
+          "index": 109,
+          "zh": "享乐；乐趣",
+          "en": "fun"
+        },
+        {
+          "index": 110,
+          "zh": "他们的；她们的；它们的",
+          "en": "their"
+        },
+        {
+          "index": 111,
+          "zh": "游泳",
+          "en": "swim"
+        },
+        {
+          "index": 112,
+          "zh": "悉尼",
+          "en": "Sydney"
+        },
+        {
+          "index": 113,
+          "zh": "去图书馆",
+          "en": "go to the library"
+        },
+        {
+          "index": 114,
+          "zh": "在公园里打篮球",
+          "en": "play basketball in the park"
+        },
+        {
+          "index": 115,
+          "zh": "在游泳池里游泳",
+          "en": "swim in the pool"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "title": "Changing for the seasons",
+      "words": [
+        {
+          "index": 116,
+          "zh": "谁的",
+          "en": "whose"
+        },
+        {
+          "index": 117,
+          "zh": "毛衣",
+          "en": "sweater"
+        },
+        {
+          "index": 118,
+          "zh": "短袜",
+          "en": "sock"
+        },
+        {
+          "index": 119,
+          "zh": "我的",
+          "en": "mine"
+        },
+        {
+          "index": 120,
+          "zh": "穿；戴",
+          "en": "wear"
+        },
+        {
+          "index": 121,
+          "zh": "衬衫",
+          "en": "shirt"
+        },
+        {
+          "index": 122,
+          "zh": "大衣；外套",
+          "en": "coat"
+        },
+        {
+          "index": 123,
+          "zh": "连衣裙",
+          "en": "dress"
+        },
+        {
+          "index": 124,
+          "zh": "哪一个；哪一些",
+          "en": "which"
+        },
+        {
+          "index": 125,
+          "zh": "季节",
+          "en": "season"
+        },
+        {
+          "index": 126,
+          "zh": "冬天",
+          "en": "winter"
+        },
+        {
+          "index": 127,
+          "zh": "下雪；雪",
+          "en": "snow"
+        },
+        {
+          "index": 128,
+          "zh": "聚会",
+          "en": "get together"
+        },
+        {
+          "index": 129,
+          "zh": "春天",
+          "en": "spring"
+        },
+        {
+          "index": 130,
+          "zh": "夏天",
+          "en": "summer"
+        },
+        {
+          "index": 131,
+          "zh": "秋天",
+          "en": "autumn"
+        },
+        {
+          "index": 132,
+          "zh": "T恤衫",
+          "en": "T-shirt"
+        },
+        {
+          "index": 133,
+          "zh": "落下",
+          "en": "fall"
+        },
+        {
+          "index": 134,
+          "zh": "叶",
+          "en": "leaf（复数 leaves）"
+        },
+        {
+          "index": 135,
+          "zh": "手套",
+          "en": "glove"
+        },
+        {
+          "index": 136,
+          "zh": "然后；那时",
+          "en": "then"
+        },
+        {
+          "index": 137,
+          "zh": "穿毛衣",
+          "en": "wear a sweater"
+        },
+        {
+          "index": 138,
+          "zh": "穿外套",
+          "en": "wear a coat"
+        },
+        {
+          "index": 139,
+          "zh": "吃月饼",
+          "en": "enjoy mooncakes"
+        },
+        {
+          "index": 140,
+          "zh": "许多节日",
+          "en": "many festivals"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="style.qss">resources/style.qss</file>
+        <file alias="data/english_grade4_upper.json">data/english_grade4_upper.json</file>
+        <file alias="icon.png">resources/icon.png</file>
+    </qresource>
+</RCC>

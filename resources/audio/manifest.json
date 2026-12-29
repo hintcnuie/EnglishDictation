@@ -1,0 +1,3064 @@
+{
+    "clip_count": 277,
+    "clips": [
+        {
+            "bytes": 63016,
+            "duration": 1.312,
+            "file": "audio/f213e846837381d6ad5e02e46820b9ff482bad2fada6af32f8e992de0e121e86.wav",
+            "lang": "EN",
+            "text": "PE",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                1
+            ]
+        },
+        {
+            "bytes": 103140,
+            "duration": 2.148,
+            "file": "audio/5bdbdfd2f9c5201f3fcbe250242a008579a2a51178516a1fec5ee1b3047c6eec.wav",
+            "lang": "ZH",
+            "text": "体育课",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                1
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/f977dfc4916261127e0d30be8cb938a7eda0e93257fc84cee30d95ecb492f399.wav",
+            "lang": "EN",
+            "text": "job",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                2
+            ]
+        },
+        {
+            "bytes": 89766,
+            "duration": 1.869,
+            "file": "audio/21449d8288b1617b830e2b688b724e1575043b42c1d6e6c574e9c737a4ef4b21.wav",
+            "lang": "ZH",
+            "text": "工作；职业",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                2
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/7290d4318be121cbfb8396091f42857eacb4d8953a026bbe42280eb61363dea3.wav",
+            "lang": "EN",
+            "text": "doctor",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                3
+            ]
+        },
+        {
+            "bytes": 81964,
+            "duration": 1.707,
+            "file": "audio/4b8a6de084d0b872e5812f1cb4956fb34ebf3757711e18203d7e4d26500a6c9c.wav",
+            "lang": "ZH",
+            "text": "医生",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                3
+            ]
+        },
+        {
+            "bytes": 57444,
+            "duration": 1.196,
+            "file": "audio/61fb1a6c5a0562a01b505df8d50e62de360367a21720686b6165bb6b7a44c85b.wav",
+            "lang": "EN",
+            "text": "farmer",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                4
+            ]
+        },
+        {
+            "bytes": 114844,
+            "duration": 2.392,
+            "file": "audio/757855055b1b2b0e4eaa82389c2e0350a2e9217f355edd0c9b0793eb2f4e4ff7.wav",
+            "lang": "ZH",
+            "text": "农场主；农民",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                4
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/18ba20d8b7c04028637d71802eb0a2eedc4b70b6a79a063cb3467862dadc9b45.wav",
+            "lang": "EN",
+            "text": "nurse",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                5
+            ]
+        },
+        {
+            "bytes": 93666,
+            "duration": 1.95,
+            "file": "audio/e587d60e0a8e57f148089e09bd496ac14f6ec48de712b4b9fef388dce3169f9e.wav",
+            "lang": "ZH",
+            "text": "护士",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                5
+            ]
+        },
+        {
+            "bytes": 76392,
+            "duration": 1.591,
+            "file": "audio/adb4c1cfa7b3b628656716e2a553cda2b0e108c43c11c9e2b592c4b9ce74db6d.wav",
+            "lang": "EN",
+            "text": "office worker",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                6
+            ]
+        },
+        {
+            "bytes": 105370,
+            "duration": 2.194,
+            "file": "audio/c2f8667ba15f4ae66925b4db2839b7116614e0385d63e0de03a34b91de3a1ee2.wav",
+            "lang": "ZH",
+            "text": "公司职员",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                6
+            ]
+        },
+        {
+            "bytes": 81964,
+            "duration": 1.707,
+            "file": "audio/2ed42eeafc38cf70ef006213704175ce6735937ed7ca20b6d91271205a8bc35f.wav",
+            "lang": "EN",
+            "text": "factory worker",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                7
+            ]
+        },
+        {
+            "bytes": 114844,
+            "duration": 2.392,
+            "file": "audio/f15ba32c4d2413bc2f3797138deb0348c0b881e07a24f33048efc07b5ef4e1a1.wav",
+            "lang": "ZH",
+            "text": "工厂工人",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                7
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/6a91b0e9ff3966de37e6d98e2935691aa92c7a9ff60a4a0669f4cfe2854ec756.wav",
+            "lang": "EN",
+            "text": "busy",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                8
+            ]
+        },
+        {
+            "bytes": 97568,
+            "duration": 2.032,
+            "file": "audio/42000f32c8ee75146952b5b001471e0ea37bb3a8559b66bc6280192b2b583789.wav",
+            "lang": "ZH",
+            "text": "忙碌的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                8
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/a7807bb432dc94d591db760ed24aebbaa6515019dbf7b7e34bfd98638acd5483.wav",
+            "lang": "EN",
+            "text": "tired",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                9
+            ]
+        },
+        {
+            "bytes": 95896,
+            "duration": 1.997,
+            "file": "audio/3fcbf4cdb7c9e2b4e7c1a857017688b1c056427a96add2a96e534da46980dc6f.wav",
+            "lang": "ZH",
+            "text": "疲倦的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                9
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/8716664e45317f85df6a3ff61ec064590e1e1360e4cd47d9494431e30d086773.wav",
+            "lang": "EN",
+            "text": "chore",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                10
+            ]
+        },
+        {
+            "bytes": 114844,
+            "duration": 2.392,
+            "file": "audio/29f2e4eba46ed7b4478254983dca06e9aec444b040debd03343becb202cf1293.wav",
+            "lang": "ZH",
+            "text": "家庭杂务",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                10
+            ]
+        },
+        {
+            "bytes": 53542,
+            "duration": 1.115,
+            "file": "audio/65387d28aff47e1510dc10ce6cad43d061bc8c5d99bc742b252a6c3fc8027f75.wav",
+            "lang": "EN",
+            "text": "cook",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                11,
+                68
+            ]
+        },
+        {
+            "bytes": 81964,
+            "duration": 1.707,
+            "file": "audio/1f48914dc16ad3e6fef5f5ffa199878c04a76ec7c1d1e541162a71dee24888be.wav",
+            "lang": "ZH",
+            "text": "烹饪；煮",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                11
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/31a776bf6eaef4940cd31f3760b6fc35b95e037de3f275833a93492908504a2d.wav",
+            "lang": "EN",
+            "text": "clean",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                12
+            ]
+        },
+        {
+            "bytes": 120416,
+            "duration": 2.508,
+            "file": "audio/db6d608685251a9309a15c3f4eef3f8dc61d20482c2d31532480b1f3b1124943.wav",
+            "lang": "ZH",
+            "text": "打扫；干净的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                12
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/caeca67dc925b4af30c01191b42414e4517c07fe8cb31ac3f79a45fd31bcebc1.wav",
+            "lang": "EN",
+            "text": "room",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                13
+            ]
+        },
+        {
+            "bytes": 80292,
+            "duration": 1.672,
+            "file": "audio/e8880e5361b287062055a90b108fa91cc88942576724da15ae8acfaf96659ca6.wav",
+            "lang": "ZH",
+            "text": "房间",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                13
+            ]
+        },
+        {
+            "bytes": 74720,
+            "duration": 1.556,
+            "file": "audio/6e5b5bb142d80293b07e5069ad468cf7d0146fdb1c1d6b4d0c22fdbba90956d4.wav",
+            "lang": "EN",
+            "text": "look after",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                14
+            ]
+        },
+        {
+            "bytes": 81964,
+            "duration": 1.707,
+            "file": "audio/ef610d40e8af19be3cc9399779e7411e8415d68f968fcdb13bd794e8c5f22891.wav",
+            "lang": "ZH",
+            "text": "照顾",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                14
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/d25986c95ab862b3fcdb3bbb65771e4e73294d4768c1a454d17c15e277968a61.wav",
+            "lang": "EN",
+            "text": "sweep",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                15
+            ]
+        },
+        {
+            "bytes": 112614,
+            "duration": 2.345,
+            "file": "audio/cf8fd412e365cfcd4bdbf2576ae18e113101256d5316b37fb224f3d660305755.wav",
+            "lang": "ZH",
+            "text": "扫",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                15
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/e3ba4c33f0a896211c0c542bf93cd2b5a869b95ef4ad790a36faee7a90185e1f.wav",
+            "lang": "EN",
+            "text": "floor",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                16
+            ]
+        },
+        {
+            "bytes": 103140,
+            "duration": 2.148,
+            "file": "audio/6c76956b0903a9ab604507359ec141f1740647050a53344dd641b10855aac255.wav",
+            "lang": "ZH",
+            "text": "地板；地面",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                16
+            ]
+        },
+        {
+            "bytes": 61344,
+            "duration": 1.277,
+            "file": "audio/a689637b5871e02410e1d04bee8d3d7b6b27c3e842f8d23b6236baa3783844d6.wav",
+            "lang": "EN",
+            "text": "together",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                17
+            ]
+        },
+        {
+            "bytes": 132120,
+            "duration": 2.752,
+            "file": "audio/219f5f9f7e1eeec6bda038438f4367a48ed141272566686ba5349d0d5090daa7.wav",
+            "lang": "ZH",
+            "text": "在一起；共同",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                17
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/0d51c356e3664458f69ee3e60d90a4111d4462d8686e66c3b08bf4067d1cac94.wav",
+            "lang": "EN",
+            "text": "people",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                18
+            ]
+        },
+        {
+            "bytes": 85864,
+            "duration": 1.788,
+            "file": "audio/d72b4942ed10080096ac8c8f9995c1db81a30383e99c83f3999e8aa335f97459.wav",
+            "lang": "ZH",
+            "text": "人；人们",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                18
+            ]
+        },
+        {
+            "bytes": 61344,
+            "duration": 1.277,
+            "file": "audio/73aaa0eabbbfb3d563e39af44c6d1e2162382c1e10822895806461be68ed1c49.wav",
+            "lang": "EN",
+            "text": "child",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                19
+            ]
+        },
+        {
+            "bytes": 109270,
+            "duration": 2.276,
+            "file": "audio/7cbd0ebf8b4dcbaf631336030b2466f528b351f2314b6604f2eb956316611af8.wav",
+            "lang": "ZH",
+            "text": "儿童；小孩",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                19
+            ]
+        },
+        {
+            "bytes": 81964,
+            "duration": 1.707,
+            "file": "audio/64d2b560b1092df96169a63682267e00ac440a57070936d6c7debdb15180685e.wav",
+            "lang": "EN",
+            "text": "do some chores",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                20
+            ]
+        },
+        {
+            "bytes": 124318,
+            "duration": 2.589,
+            "file": "audio/b77b84e00937a07910ba5c6dc7cad7c2388de2bb0ae675014fb9e98c8b9af7c1.wav",
+            "lang": "ZH",
+            "text": "做一些家务",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                20
+            ]
+        },
+        {
+            "bytes": 74720,
+            "duration": 1.556,
+            "file": "audio/7f1860f08357129e7ab08111d40c925ddd874fffccbb2322ea9ddeb9586aeb19.wav",
+            "lang": "EN",
+            "text": "clean the room",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                21,
+                82
+            ]
+        },
+        {
+            "bytes": 110942,
+            "duration": 2.31,
+            "file": "audio/02a013f23a8dc75de8a19321fe09aed3885df842b8d8e60c1052d9991b678607.wav",
+            "lang": "ZH",
+            "text": "打扫房间",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                21,
+                82
+            ]
+        },
+        {
+            "bytes": 85864,
+            "duration": 1.788,
+            "file": "audio/9d6f50740902af1ad3564ffdb25dde14596657fe5b43e1b091b852ca662616e9.wav",
+            "lang": "EN",
+            "text": "sweep the floor",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                22
+            ]
+        },
+        {
+            "bytes": 91996,
+            "duration": 1.916,
+            "file": "audio/97d883f8d42485d4858719548660ce70f48c440e4adc12d17ec25bbd9e90fef7.wav",
+            "lang": "ZH",
+            "text": "扫地",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                22
+            ]
+        },
+        {
+            "bytes": 57444,
+            "duration": 1.196,
+            "file": "audio/e5c2f7d803b430d8b577b214c015004dd5b8938cc6b52d7a62a5647c7e87272a.wav",
+            "lang": "EN",
+            "text": "his",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                23
+            ]
+        },
+        {
+            "bytes": 85864,
+            "duration": 1.788,
+            "file": "audio/5a6591154b34a7edbc97d25a3a14a3a3947ec6a609b89aca6e2ba5e9dc551966.wav",
+            "lang": "ZH",
+            "text": "他的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                23
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/61da3fa91200ac37b06ce2eec6e1e8b3622e77d0ae2e98cd1302ba759888f78f.wav",
+            "lang": "EN",
+            "text": "strong",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                24
+            ]
+        },
+        {
+            "bytes": 105370,
+            "duration": 2.194,
+            "file": "audio/5e5cdcd941b72645a78483b511738cec4d58d4e8bcd3384385ccb71656466f8a.wav",
+            "lang": "ZH",
+            "text": "强壮的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                24
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/717a50c9e7d291eaf2507e1804af42626c8b7caea97bf05e6a16805ba1b9c99a.wav",
+            "lang": "EN",
+            "text": "hair",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                25
+            ]
+        },
+        {
+            "bytes": 88094,
+            "duration": 1.834,
+            "file": "audio/a880af01fbd469fb25bab31f93d289a66c771e5628d8bc96a77f10ba4a6b26fd.wav",
+            "lang": "ZH",
+            "text": "头发",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                25
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/40c7f076fad47dbdb1778ba1397808c541bf25a750b26bf301bf3781253b2b18.wav",
+            "lang": "EN",
+            "text": "kind",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                26
+            ]
+        },
+        {
+            "bytes": 95896,
+            "duration": 1.997,
+            "file": "audio/286b0070b45bc69a5c5c8264af339fe692a45af271ca90ef9ce1f57f96975fd8.wav",
+            "lang": "ZH",
+            "text": "友好的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                26
+            ]
+        },
+        {
+            "bytes": 64688,
+            "duration": 1.347,
+            "file": "audio/2fb922488f2b3ee0a6db22501a456f3c505a2926a574cc7f372886685d093d09.wav",
+            "lang": "EN",
+            "text": "quiet",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                27
+            ]
+        },
+        {
+            "bytes": 97568,
+            "duration": 2.032,
+            "file": "audio/f3eb47807f2a88759e82e843c03d368deac5674e040e3a7a20b6ce9e9243d694.wav",
+            "lang": "ZH",
+            "text": "文静的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                27
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/9bd6783044b6de39e342ae83183f907611a2e90c782e9be8d6ff419675b497a8.wav",
+            "lang": "EN",
+            "text": "best",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                28
+            ]
+        },
+        {
+            "bytes": 103140,
+            "duration": 2.148,
+            "file": "audio/3333bf18eeeac519ee9f30cef2d09657a4bfde7711605e994869e9281f0d0638.wav",
+            "lang": "ZH",
+            "text": "最好的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                28
+            ]
+        },
+        {
+            "bytes": 53542,
+            "duration": 1.115,
+            "file": "audio/9e72f2d17a939232599c0bca9933d6d93d5f4ce16c52fc5dcc5f5f4ff5059546.wav",
+            "lang": "EN",
+            "text": "read",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                29
+            ]
+        },
+        {
+            "bytes": 91996,
+            "duration": 1.916,
+            "file": "audio/b401a788f6eb76f7982a1b058dc7e1bc6aef0b820a6ded28199ded51ca165e28.wav",
+            "lang": "ZH",
+            "text": "阅读",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                29
+            ]
+        },
+        {
+            "bytes": 63016,
+            "duration": 1.312,
+            "file": "audio/57216981cc6d575eb1813bcf74013268bdd845f67571befaf6a87d83dd438058.wav",
+            "lang": "EN",
+            "text": "Chinese",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                30
+            ]
+        },
+        {
+            "bytes": 129890,
+            "duration": 2.705,
+            "file": "audio/130497236f8a794c4e0220878f1581a3ba2fe8c46af2e59ab34949802d138609.wav",
+            "lang": "ZH",
+            "text": "中文；中国人；中国的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                30
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/913134d6943c38fadb3bfd4d82a8fab2bc27baeb328adee4ba20596d7881d851.wav",
+            "lang": "EN",
+            "text": "play",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                31
+            ]
+        },
+        {
+            "bytes": 89766,
+            "duration": 1.869,
+            "file": "audio/8e481696b26ba1fd5ca811599695fe8e3967a67382a275910c3ad3c66901eb04.wav",
+            "lang": "ZH",
+            "text": "玩耍",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                31
+            ]
+        },
+        {
+            "bytes": 57444,
+            "duration": 1.196,
+            "file": "audio/64ce6de6658bb68b9fac490e43e9a99935a299fe6bb6476d85356fdbaf3b0e72.wav",
+            "lang": "EN",
+            "text": "game",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                32
+            ]
+        },
+        {
+            "bytes": 85864,
+            "duration": 1.788,
+            "file": "audio/63e6b93116bdc43004c28970e42867e605fbdac3f1d4b25e40f0d2307ca93ff6.wav",
+            "lang": "ZH",
+            "text": "游戏",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                32
+            ]
+        },
+        {
+            "bytes": 63016,
+            "duration": 1.312,
+            "file": "audio/bbac2a4c6a7700569371d9636c1e4d9712bd6406cd197c47c7d66b351ddda6b3.wav",
+            "lang": "EN",
+            "text": "football",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                33
+            ]
+        },
+        {
+            "bytes": 105370,
+            "duration": 2.194,
+            "file": "audio/bd6b7c3d197196aafc45b7dfebe20bdf208166d268542dd73e41ab6abd7a8039.wav",
+            "lang": "ZH",
+            "text": "足球运动",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                33
+            ]
+        },
+        {
+            "bytes": 72490,
+            "duration": 1.509,
+            "file": "audio/7f4343a2c0f63cfed6109a77310417c3f8c234598acc63973a1f9b28f8af4002.wav",
+            "lang": "EN",
+            "text": "basketball",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                34
+            ]
+        },
+        {
+            "bytes": 124318,
+            "duration": 2.589,
+            "file": "audio/1b23f423ac0d36b925346fdfb75cf1f77496907de2bf374892b7da33b0bf636b.wav",
+            "lang": "ZH",
+            "text": "篮球运动",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                34
+            ]
+        },
+        {
+            "bytes": 64688,
+            "duration": 1.347,
+            "file": "audio/f0b48bbfc269e22af39fb850e0bfd598f6eb6e5460322b59d7e33a9e3bef8dc8.wav",
+            "lang": "EN",
+            "text": "always",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                35
+            ]
+        },
+        {
+            "bytes": 99240,
+            "duration": 2.067,
+            "file": "audio/4a8f2f91d21dd37565f43bcb2329575f60c964d06c06e7db269fad4e504dcfe0.wav",
+            "lang": "ZH",
+            "text": "总是",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                35
+            ]
+        },
+        {
+            "bytes": 76392,
+            "duration": 1.591,
+            "file": "audio/16123a276d7902eaae8e23bca99bca14cceb5a7f70f015355bab113cb5357716.wav",
+            "lang": "EN",
+            "text": "play football",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                36
+            ]
+        },
+        {
+            "bytes": 114844,
+            "duration": 2.392,
+            "file": "audio/457086e147963c48df61c36a1ef1c6fbc1452a4472e8e99d8a4908ae6b57c2f9.wav",
+            "lang": "ZH",
+            "text": "踢足球",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                36
+            ]
+        },
+        {
+            "bytes": 89766,
+            "duration": 1.869,
+            "file": "audio/acadfcfa55c415edf1e30b5ff90ca41dc3650b7d78740fbef7c865705c21db26.wav",
+            "lang": "EN",
+            "text": "play basketball",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                37
+            ]
+        },
+        {
+            "bytes": 112614,
+            "duration": 2.345,
+            "file": "audio/088b1f92a3d307660fc9ea7889165da81b23bfdc50747f19f0f545990dc5d3cc.wav",
+            "lang": "ZH",
+            "text": "打篮球",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                37
+            ]
+        },
+        {
+            "bytes": 70818,
+            "duration": 1.474,
+            "file": "audio/20a4fff52c6764afaaabf573cbbba5c67ad4dfea96d928ab38013932ab617fd3.wav",
+            "lang": "EN",
+            "text": "play games",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                38
+            ]
+        },
+        {
+            "bytes": 107042,
+            "duration": 2.229,
+            "file": "audio/5b764735ae03151913f9b4fb8667bb030d313b0379f6a69eba9eb42269b2e3e9.wav",
+            "lang": "ZH",
+            "text": "玩游戏",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                38
+            ]
+        },
+        {
+            "bytes": 70818,
+            "duration": 1.474,
+            "file": "audio/a83e951cc1f725065a019b1d54ecc50407b9e32da06cdbbf412b317930e9a556.wav",
+            "lang": "EN",
+            "text": "best friend",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                39
+            ]
+        },
+        {
+            "bytes": 118744,
+            "duration": 2.473,
+            "file": "audio/3565597faa15b955b3574e9c8f2d656c40734212dc346ed7883a36c54b639800.wav",
+            "lang": "ZH",
+            "text": "最好的朋友",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                39
+            ]
+        },
+        {
+            "bytes": 76392,
+            "duration": 1.591,
+            "file": "audio/f48aa19b33b846eabb869994986a71047aab37e7fc0750bc15af6559b5701bb7.wav",
+            "lang": "EN",
+            "text": "read books",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                40
+            ]
+        },
+        {
+            "bytes": 101468,
+            "duration": 2.113,
+            "file": "audio/66ab17eacfd97cdb719fc57ea7cd3cf19b6bd0b49e5bc418cb5baa9f8df47ad5.wav",
+            "lang": "ZH",
+            "text": "读书",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                40
+            ]
+        },
+        {
+            "bytes": 66918,
+            "duration": 1.393,
+            "file": "audio/76e26daaf460f52039a8fe83fd5c65f5e66ffec34574a5205cf25492074e3a1c.wav",
+            "lang": "EN",
+            "text": "afternoon",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                41
+            ]
+        },
+        {
+            "bytes": 81964,
+            "duration": 1.707,
+            "file": "audio/eb3a8547e2c338111dd253f3322f9067814b86e9ed87a8b22a2fa92d7f90aa66.wav",
+            "lang": "ZH",
+            "text": "下午",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                41
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/4bf81393753dfa096a6ad45a47cd3138b6ad5bca84306b2dc0a790281c952983.wav",
+            "lang": "EN",
+            "text": "there",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                42
+            ]
+        },
+        {
+            "bytes": 172244,
+            "duration": 3.587,
+            "file": "audio/ac30619abcdfa78a20cfe0b2e617300d8f607178a6d5312de9946f4c84b0de11.wav",
+            "lang": "ZH",
+            "text": "表示存在或发生",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                42
+            ]
+        },
+        {
+            "bytes": 70818,
+            "duration": 1.474,
+            "file": "audio/75bcc0939c19fb756c08716629f2cc582f231fcc094d4c940adcc7f05afba3ed.wav",
+            "lang": "EN",
+            "text": "playground",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                43
+            ]
+        },
+        {
+            "bytes": 158868,
+            "duration": 3.309,
+            "file": "audio/b85f88449bb8dda886078266b7b1409fed4291c80d6df0dfd7f3b75f8c94f7c6.wav",
+            "lang": "ZH",
+            "text": "游乐场；操场",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                43
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/fd514857a4175aaa3d2a3c11d6b4b410f4de68f8a48a1b2d510dfbc86a7fef64.wav",
+            "lang": "EN",
+            "text": "park",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                44
+            ]
+        },
+        {
+            "bytes": 91996,
+            "duration": 1.916,
+            "file": "audio/800b03c650d645bbbaa2e6c2ebce6bcda131de3e95a2fbdf447b403d70705a7c.wav",
+            "lang": "ZH",
+            "text": "公园",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                44
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/35b1f1339c04ba8478c7ca29c9d5ff1113aeaf0eb185cb779efe1ec3d64a1297.wav",
+            "lang": "EN",
+            "text": "over",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                45
+            ]
+        },
+        {
+            "bytes": 112614,
+            "duration": 2.345,
+            "file": "audio/40d32df8a490ca52a824318a724640a07919efe6e30591ec9848c557600a4096.wav",
+            "lang": "ZH",
+            "text": "在……的远端",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                45
+            ]
+        },
+        {
+            "bytes": 63016,
+            "duration": 1.312,
+            "file": "audio/3c6f3622c352ff0e66dfe1375ca755fa5d6b15056a24aa9e1203589a90d79b01.wav",
+            "lang": "EN",
+            "text": "hospital",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                46
+            ]
+        },
+        {
+            "bytes": 78620,
+            "duration": 1.637,
+            "file": "audio/4b65d7ef2962ea7a9be60d1d15d93d4f1df1ce6b198cb77075dda32e1279612c.wav",
+            "lang": "ZH",
+            "text": "医院",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                46
+            ]
+        },
+        {
+            "bytes": 57444,
+            "duration": 1.196,
+            "file": "audio/d69e128a5f49da86680080566749b3d2f957e285e5263dbb87285c788940bf56.wav",
+            "lang": "EN",
+            "text": "shop",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                47
+            ]
+        },
+        {
+            "bytes": 97568,
+            "duration": 2.032,
+            "file": "audio/4f671d3c8a155024a202b1884ef64db77137186f0b9038b69606340a8d31e52d.wav",
+            "lang": "ZH",
+            "text": "商店",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                47
+            ]
+        },
+        {
+            "bytes": 63016,
+            "duration": 1.312,
+            "file": "audio/280161c9f8607a10efff39af7425d5093a052dc5337722c723df587b0917c4fa.wav",
+            "lang": "EN",
+            "text": "toilet",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                48
+            ]
+        },
+        {
+            "bytes": 162770,
+            "duration": 3.39,
+            "file": "audio/9be54962efeb80d1e28dd8dc22f7b33c58356de00fc1bb0fad6071ffce5d2542.wav",
+            "lang": "ZH",
+            "text": "厕所；卫生间",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                48
+            ]
+        },
+        {
+            "bytes": 66918,
+            "duration": 1.393,
+            "file": "audio/b1986d9e69cf3a136a5117eed73d49aa96a77911326bb275a80561dab57d6fc8.wav",
+            "lang": "EN",
+            "text": "bus stop",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                49
+            ]
+        },
+        {
+            "bytes": 120416,
+            "duration": 2.508,
+            "file": "audio/fb1b58b678caa9e1e34b00b458d34a4e34cd900b04ab5ff8e24176fbd9d36c01.wav",
+            "lang": "ZH",
+            "text": "公共汽车站",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                49
+            ]
+        },
+        {
+            "bytes": 63016,
+            "duration": 1.312,
+            "file": "audio/cdb7f9353e78739b16c3b896dd9f34034b3b23177cf40628e4615255814932a2.wav",
+            "lang": "EN",
+            "text": "library",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                50
+            ]
+        },
+        {
+            "bytes": 101468,
+            "duration": 2.113,
+            "file": "audio/28573088a878491889b1f45e6250058aa19ce948cc78df8aafd843a65962add8.wav",
+            "lang": "ZH",
+            "text": "图书馆",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                50
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/1f9673a7be23d79691b692d770c72aa7dd3d7e2d79d5cf6c53114c51d780e308.wav",
+            "lang": "EN",
+            "text": "sport",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                51
+            ]
+        },
+        {
+            "bytes": 120416,
+            "duration": 2.508,
+            "file": "audio/72a21f47f20408f3cef2dea7300a8eee76e21a72c6618d2e4462dd58de519e91.wav",
+            "lang": "ZH",
+            "text": "体育运动",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                51
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/1006804b5d522895a706952fcf4ce39969db6af553976aa053783c878df3f120.wav",
+            "lang": "EN",
+            "text": "walk",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                52
+            ]
+        },
+        {
+            "bytes": 114844,
+            "duration": 2.392,
+            "file": "audio/88e931625ecb39640bebefb62c9fa45c678e427e4d1c7b9add9d691169986e12.wav",
+            "lang": "ZH",
+            "text": "散步；行走",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                52
+            ]
+        },
+        {
+            "bytes": 57444,
+            "duration": 1.196,
+            "file": "audio/de89c29f8e7ca951e2b3ba0c00ca5b8602a223dd2e053d211d9627afc472557d.wav",
+            "lang": "EN",
+            "text": "with",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                53
+            ]
+        },
+        {
+            "bytes": 136020,
+            "duration": 2.833,
+            "file": "audio/50d2e93937da332ddf4c194006c8d192ab18c2ed35f82aadde5afcda4d679d20.wav",
+            "lang": "ZH",
+            "text": "和……一起；带有",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                53
+            ]
+        },
+        {
+            "bytes": 63016,
+            "duration": 1.312,
+            "file": "audio/658ebac213b4d803ee3230c9d68d07e63e6f50ea0dab6107d4d493061b4c7ccc.wav",
+            "lang": "EN",
+            "text": "favourite",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                54
+            ]
+        },
+        {
+            "bytes": 122646,
+            "duration": 2.554,
+            "file": "audio/ec2cda1f233dd5dd5f5ce2f9edd160f0b5b23cf7bd0ffe9dec680615f52bb32b.wav",
+            "lang": "ZH",
+            "text": "最喜欢的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                54
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/fd6b560af77aba89f84574772346dd7d2387b5d8226187e3fa098f034ac436ce.wav",
+            "lang": "EN",
+            "text": "place",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                55
+            ]
+        },
+        {
+            "bytes": 101468,
+            "duration": 2.113,
+            "file": "audio/553b3e153da4e11277206699826032e54204ea915787406cc602bfc2a48a301f.wav",
+            "lang": "ZH",
+            "text": "地方；场所",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                55
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/0718bb8c6aca126e228e123bbedfde872aa3ba00ea7b36497d14cc60f2c089af.wav",
+            "lang": "EN",
+            "text": "photo",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                56
+            ]
+        },
+        {
+            "bytes": 101468,
+            "duration": 2.113,
+            "file": "audio/65d3643df434d5c5fdcf9102a67562368ef41414ad074bc400e245023f46ad54.wav",
+            "lang": "ZH",
+            "text": "照片",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                56
+            ]
+        },
+        {
+            "bytes": 57444,
+            "duration": 1.196,
+            "file": "audio/ef20777c35f7d13b0ce4569e3ed341fd6cd534ce2b94859c8faed86341f53bb4.wav",
+            "lang": "EN",
+            "text": "story",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                57
+            ]
+        },
+        {
+            "bytes": 84194,
+            "duration": 1.753,
+            "file": "audio/ef6556974e1f214c932fcf6767b7e554a24a2455dcee1d6594f6748c4fa34e0f.wav",
+            "lang": "ZH",
+            "text": "故事",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                57
+            ]
+        },
+        {
+            "bytes": 49642,
+            "duration": 1.033,
+            "file": "audio/66639fdee64a0c2aa785fe33ac8ead3de0b41e53d18512a0fe62d24d2196989c.wav",
+            "lang": "EN",
+            "text": "buy",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                58
+            ]
+        },
+        {
+            "bytes": 85864,
+            "duration": 1.788,
+            "file": "audio/c1935ac2be699923eef33fdc5e01f35510566ad487ab2223753ca10043b59e53.wav",
+            "lang": "ZH",
+            "text": "购买",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                58
+            ]
+        },
+        {
+            "bytes": 84194,
+            "duration": 1.753,
+            "file": "audio/55d255c26028e7c8b6bdf9c7f82c7d107a774cba04e714e5785a0391bae88d2d.wav",
+            "lang": "EN",
+            "text": "go to the park",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                59
+            ]
+        },
+        {
+            "bytes": 103140,
+            "duration": 2.148,
+            "file": "audio/e63344c8a3916f38f3ee029aa94895ee4366b4733b2064440a03ab322fc9acdb.wav",
+            "lang": "ZH",
+            "text": "去公园",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                59
+            ]
+        },
+        {
+            "bytes": 78620,
+            "duration": 1.637,
+            "file": "audio/3f327d7696b0304b51fd0830aa545eb241df912907fa5ab427bcb9726bbe5cd4.wav",
+            "lang": "EN",
+            "text": "on the playground",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                60
+            ]
+        },
+        {
+            "bytes": 110942,
+            "duration": 2.31,
+            "file": "audio/ab834924bdd76493f478a6a6ab754028f14261d7c54c8cc8509334eb2267ee50.wav",
+            "lang": "ZH",
+            "text": "在操场上",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                60
+            ]
+        },
+        {
+            "bytes": 76392,
+            "duration": 1.591,
+            "file": "audio/3b34190213c2eab21c8162e48d0fac1c92e958e689bfd8fae4a146ea685b8f5e.wav",
+            "lang": "EN",
+            "text": "take photos",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                61
+            ]
+        },
+        {
+            "bytes": 84194,
+            "duration": 1.753,
+            "file": "audio/f4c35375b844dfc812305870affe3628f94529c0adaecd0e6ac9de5e09a4ad64.wav",
+            "lang": "ZH",
+            "text": "拍照",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                61
+            ]
+        },
+        {
+            "bytes": 85864,
+            "duration": 1.788,
+            "file": "audio/04607a6820360b3c8cc08891a0c814c13aeaeeb84686cb6b6d8e62aff5f3b29b.wav",
+            "lang": "EN",
+            "text": "read a story",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                62
+            ]
+        },
+        {
+            "bytes": 85864,
+            "duration": 1.788,
+            "file": "audio/0abceafe7117c3fdfe5c5ba6f8d96d3478f8b984f58234c0c794a5f784d90174.wav",
+            "lang": "ZH",
+            "text": "读故事",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                62
+            ]
+        },
+        {
+            "bytes": 84194,
+            "duration": 1.753,
+            "file": "audio/0fbe86232e6d3ddd5669dc442c76bd45c708dc5c274937b695dcced27569115c.wav",
+            "lang": "EN",
+            "text": "near the hospital",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                63
+            ]
+        },
+        {
+            "bytes": 120416,
+            "duration": 2.508,
+            "file": "audio/9b9edc68d5ed1ef610e1de26d69562ee43c64c2bb20cef39c95de7741212ee5d.wav",
+            "lang": "ZH",
+            "text": "在医院附近",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                63
+            ]
+        },
+        {
+            "bytes": 74720,
+            "duration": 1.556,
+            "file": "audio/26a34a4643adf28def6d4fb932d3e712d5d843cfd08a0945667bb2b619e629fd.wav",
+            "lang": "EN",
+            "text": "firefighter",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                64
+            ]
+        },
+        {
+            "bytes": 114844,
+            "duration": 2.392,
+            "file": "audio/a364f5cbcaa77958c68d3c3f957a0beeb5d688121b13a9a1b07f5ce71c2c24ac.wav",
+            "lang": "ZH",
+            "text": "消防队员",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                64
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/25fadeb74a9e12655fc96e5b1489d4562c761a7d5555c3462fbdeb6de07a7457.wav",
+            "lang": "EN",
+            "text": "why",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                65
+            ]
+        },
+        {
+            "bytes": 93666,
+            "duration": 1.95,
+            "file": "audio/a8fb7652eceafbbb3e9d0798f5e3ce50f569ec282f4a2d29231852f9447b08f3.wav",
+            "lang": "ZH",
+            "text": "为什么",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                65
+            ]
+        },
+        {
+            "bytes": 61344,
+            "duration": 1.277,
+            "file": "audio/7f36fcb042e62e68b17e61a86d5ea97918e02821a2c21a8c19a267af19785fab.wav",
+            "lang": "EN",
+            "text": "driver",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                66
+            ]
+        },
+        {
+            "bytes": 103140,
+            "duration": 2.148,
+            "file": "audio/26ebf1d356b9fb534d91ddc035004c3f3ebe11c0c29dfd3ad6e7316fdbcfdad9.wav",
+            "lang": "ZH",
+            "text": "司机",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                66
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/306e87edb070a83e9443b2d2006df8167235907c2fee63fad24f9e3273b48b66.wav",
+            "lang": "EN",
+            "text": "cleaner",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                67
+            ]
+        },
+        {
+            "bytes": 105370,
+            "duration": 2.194,
+            "file": "audio/55b76be20a1b133060c5eb4df7eb31644f674857d61278724a70eede9d91b473.wav",
+            "lang": "ZH",
+            "text": "清洁工",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                67
+            ]
+        },
+        {
+            "bytes": 91996,
+            "duration": 1.916,
+            "file": "audio/b9774389feb8168597668c3b516811f23d7ffec6b71cd9874c5dfa0ee8f76c86.wav",
+            "lang": "ZH",
+            "text": "厨师",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                68
+            ]
+        },
+        {
+            "bytes": 81964,
+            "duration": 1.707,
+            "file": "audio/d8a72f4efdb92b3f4d81c1a226307b8ff50a3fab5b920cdd3806cde8e4255dd6.wav",
+            "lang": "EN",
+            "text": "delivery worker",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                69
+            ]
+        },
+        {
+            "bytes": 107042,
+            "duration": 2.229,
+            "file": "audio/272a860b5b637698911c204a88b27fc04a8c9ba42164a067ab08a099fc24ff5a.wav",
+            "lang": "ZH",
+            "text": "快递员",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                69
+            ]
+        },
+        {
+            "bytes": 72490,
+            "duration": 1.509,
+            "file": "audio/0fae5e2726ba365a5af076bd1fffdda5453a9e8e4372d7e03776183224a7d4f2.wav",
+            "lang": "EN",
+            "text": "important",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                70
+            ]
+        },
+        {
+            "bytes": 88094,
+            "duration": 1.834,
+            "file": "audio/f79780d08f84da8e3068e68fb3fe69965c67c116b6cbb3d4909549f5a44459d6.wav",
+            "lang": "ZH",
+            "text": "重要的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                70
+            ]
+        },
+        {
+            "bytes": 81964,
+            "duration": 1.707,
+            "file": "audio/f351df5098d423778a9a21c887831b32d71d768691ad612e6edb0c8a8574e54c.wav",
+            "lang": "EN",
+            "text": "police officer",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                71
+            ]
+        },
+        {
+            "bytes": 114844,
+            "duration": 2.392,
+            "file": "audio/7a0973347ae09e5dca27c3a7889b84fe8d2050bec30784c2a4d0ace0fb4be1bc.wav",
+            "lang": "ZH",
+            "text": "警察；警员",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                71
+            ]
+        },
+        {
+            "bytes": 74720,
+            "duration": 1.556,
+            "file": "audio/6a67441b1095e37fd58f2cb3b54691c05c16e1b125284d12b65b51006df6f42f.wav",
+            "lang": "EN",
+            "text": "a lot of",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                72
+            ]
+        },
+        {
+            "bytes": 120416,
+            "duration": 2.508,
+            "file": "audio/389e826cd9960b8ec8759b8875e481fb7a6daac83ce90b6b8244f61451b90d50.wav",
+            "lang": "ZH",
+            "text": "大量；许多",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                72
+            ]
+        },
+        {
+            "bytes": 57444,
+            "duration": 1.196,
+            "file": "audio/fb2a87fd4453f6130de7a0004e3d4e9aa9fde41c49ca73cb82f9166bda91136e.wav",
+            "lang": "EN",
+            "text": "those",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                73
+            ]
+        },
+        {
+            "bytes": 89766,
+            "duration": 1.869,
+            "file": "audio/3d3bd17f357cb2e8281af94145a61ef5547108a42bedc9de5ba86cea920301b1.wav",
+            "lang": "ZH",
+            "text": "那些",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                73
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/67b12d5e3abb3213a0a4145c09ca78600dabd5e80fbe17a03f042aefb250c80d.wav",
+            "lang": "EN",
+            "text": "bed",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                74
+            ]
+        },
+        {
+            "bytes": 88094,
+            "duration": 1.834,
+            "file": "audio/e398303aaf388d2e686709d0f935c9a7e2fc3e4a629c47d533817ae423ec0ca1.wav",
+            "lang": "ZH",
+            "text": "床",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                74
+            ]
+        },
+        {
+            "bytes": 76392,
+            "duration": 1.591,
+            "file": "audio/e4bef063fff53ad934c7a939f854ca23cb895a7cde3e7ef808b6d3e92fe3c644.wav",
+            "lang": "EN",
+            "text": "make the bed",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                75
+            ]
+        },
+        {
+            "bytes": 85864,
+            "duration": 1.788,
+            "file": "audio/35f6d558c1ffe9ebefdca3627cb3858609d60e68e3fc49c90381377e10cf8c65.wav",
+            "lang": "ZH",
+            "text": "铺床",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                75
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/9f5fbd11f0f2a5efef97d94a362dab6fedc86d44ff6d89305b966d7a9e22ee3d.wav",
+            "lang": "EN",
+            "text": "old",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                76
+            ]
+        },
+        {
+            "bytes": 132120,
+            "duration": 2.752,
+            "file": "audio/a9bf63f0380cab5f0ebf2eb45ec3822cb3126b00ab89839e2e6bbc55db3a0044.wav",
+            "lang": "ZH",
+            "text": "过去的；年纪大的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                76
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/e7a15c5b62b0d1649b79fd01b65c386ec802fa24423d47f4be18c82d7e757a20.wav",
+            "lang": "EN",
+            "text": "tell",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                77
+            ]
+        },
+        {
+            "bytes": 103140,
+            "duration": 2.148,
+            "file": "audio/0e49a758e546cb9fb85d72b3f90880f56aae4369d10390a4363220601f98d9da.wav",
+            "lang": "ZH",
+            "text": "讲述；告诉",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                77
+            ]
+        },
+        {
+            "bytes": 63016,
+            "duration": 1.312,
+            "file": "audio/e650ae9deea20e0eb1ad1109e21fb500f3a4723b4730568b449c91fe5ce0cd3e.wav",
+            "lang": "EN",
+            "text": "everyone",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                78
+            ]
+        },
+        {
+            "bytes": 89766,
+            "duration": 1.869,
+            "file": "audio/50aec7bb2e67d8ca91f13143d6a1f814638d84ed6ceba96de0783c0a37a27ea6.wav",
+            "lang": "ZH",
+            "text": "每人",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                78
+            ]
+        },
+        {
+            "bytes": 68590,
+            "duration": 1.428,
+            "file": "audio/cd7f14049c4c8dfaf418ce5305d880eb4fc6436f7da815d863725536f2819309.wav",
+            "lang": "EN",
+            "text": "volunteer",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                79
+            ]
+        },
+        {
+            "bytes": 105370,
+            "duration": 2.194,
+            "file": "audio/db729fdd317425f0f0315a6736e3e68130cf95659b7ee483bca02b8b0806ebc6.wav",
+            "lang": "ZH",
+            "text": "志愿者",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                79
+            ]
+        },
+        {
+            "bytes": 63016,
+            "duration": 1.312,
+            "file": "audio/41053938fb4fbd8f2de8ca547b145b3d0c932cd8d2ef44c29418f189a66473c9.wav",
+            "lang": "EN",
+            "text": "Mrs",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                80
+            ]
+        },
+        {
+            "bytes": 110942,
+            "duration": 2.31,
+            "file": "audio/63056c6f84460e94fa22467a9bae1e2bbe4893f54a6d3ea6359ae2e074e2370e.wav",
+            "lang": "ZH",
+            "text": "太太；夫人",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                80
+            ]
+        },
+        {
+            "bytes": 93666,
+            "duration": 1.95,
+            "file": "audio/2239ef76cb823f9b49f75e2dcf181984b5d326b27e3c2371fde6558e91547c1d.wav",
+            "lang": "EN",
+            "text": "help the community",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                81
+            ]
+        },
+        {
+            "bytes": 112614,
+            "duration": 2.345,
+            "file": "audio/25e41ee4916d94d918b83901001e3c3e356676dfcf922d3417e1db0c999c6cce.wav",
+            "lang": "ZH",
+            "text": "帮助社区",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                81
+            ]
+        },
+        {
+            "bytes": 72490,
+            "duration": 1.509,
+            "file": "audio/9e8fd5647a4730a2a961f60e865927b3f70ef8fb170a0232b4ebbcebb8dd5e0d.wav",
+            "lang": "EN",
+            "text": "give food",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                83
+            ]
+        },
+        {
+            "bytes": 101468,
+            "duration": 2.113,
+            "file": "audio/8ce16b1e3d9d6efa69d2aa130f7398a2ce994027a361007031b8e3e06e564a15.wav",
+            "lang": "ZH",
+            "text": "送食物",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                83
+            ]
+        },
+        {
+            "bytes": 74720,
+            "duration": 1.556,
+            "file": "audio/e7e09280267d58af9dcd812c7769cc4ebd747a6536b45fc50dab7a08a97df9e5.wav",
+            "lang": "EN",
+            "text": "work together",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                84
+            ]
+        },
+        {
+            "bytes": 112614,
+            "duration": 2.345,
+            "file": "audio/81b34d53a8febf389591e23aa110ea6d25ea0d327bb540734a2032966044037c.wav",
+            "lang": "ZH",
+            "text": "一起工作",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                84
+            ]
+        },
+        {
+            "bytes": 91996,
+            "duration": 1.916,
+            "file": "audio/3012f5af8d1786e65bc0403f403dc156c90e37f47b03cb8da21903670ddeb718.wav",
+            "lang": "EN",
+            "text": "help old people",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                85
+            ]
+        },
+        {
+            "bytes": 112614,
+            "duration": 2.345,
+            "file": "audio/61519a3fe4a89bd3f33792b6cbab8fcfaf6cec982499b4437da54667fb34071d.wav",
+            "lang": "ZH",
+            "text": "帮助老人",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                85
+            ]
+        },
+        {
+            "bytes": 84194,
+            "duration": 1.753,
+            "file": "audio/654d3f78f691152c1aa00997f853f5a6d4a545aa859e3b32db8520c11f6e6cd6.wav",
+            "lang": "EN",
+            "text": "clean the street",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                86
+            ]
+        },
+        {
+            "bytes": 116516,
+            "duration": 2.426,
+            "file": "audio/c21dd5defb45397df34ab4ede2f0dae221864ba6fa0509e12b9e7351e681c047.wav",
+            "lang": "ZH",
+            "text": "打扫街道",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                86
+            ]
+        },
+        {
+            "bytes": 74720,
+            "duration": 1.556,
+            "file": "audio/f268a594e201094f7127705958ff5be2690d59a9fbc883d007976f71c36f8758.wav",
+            "lang": "EN",
+            "text": "many people",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                87
+            ]
+        },
+        {
+            "bytes": 103140,
+            "duration": 2.148,
+            "file": "audio/cb9cd1db407d43e2fa863a77d1c02c297eaf0c8bc4d08153e2da0b1d21eb5b60.wav",
+            "lang": "ZH",
+            "text": "许多人",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                87
+            ]
+        },
+        {
+            "bytes": 78620,
+            "duration": 1.637,
+            "file": "audio/87462de1b109dbded8ccde97f9ebb3628b86661bbc86f30dc28f36e2483c576b.wav",
+            "lang": "EN",
+            "text": "in the community",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                88
+            ]
+        },
+        {
+            "bytes": 103140,
+            "duration": 2.148,
+            "file": "audio/1ac5e426a4a4c67fc1064bcc4bb3fa0d1c1763f110514fe7bce72569bedbe1d0.wav",
+            "lang": "ZH",
+            "text": "在社区",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                88
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/901b458c1d06b09d470eabf451b87c3295f00b1a2ea7020b7618418fd1115e32.wav",
+            "lang": "EN",
+            "text": "speak",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                89
+            ]
+        },
+        {
+            "bytes": 116516,
+            "duration": 2.426,
+            "file": "audio/03ad21e147aeb16d0ca8dee3f4ded1af3aab4dcf282ee379656e28d458f1afa6.wav",
+            "lang": "ZH",
+            "text": "说话；发言",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                89
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/d779304bdf43b90af0001d3cbcdae6e9b71fc4957c1bfc148b68f1869a2774db.wav",
+            "lang": "EN",
+            "text": "weather",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                90
+            ]
+        },
+        {
+            "bytes": 89766,
+            "duration": 1.869,
+            "file": "audio/f09bda1fdc434d9f4dc8d295426fc330c713414b94e443333d077f039eefa387.wav",
+            "lang": "ZH",
+            "text": "天气",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                90
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/9e2b4bb6fc052106d39493197ae8e772e2ecd6054b8b5e68c235d2c2183282b2.wav",
+            "lang": "EN",
+            "text": "sunny",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                91
+            ]
+        },
+        {
+            "bytes": 136020,
+            "duration": 2.833,
+            "file": "audio/5cb28ddd769c8d784cb03e3816aca935f0d6ac1599c1e2f4b6bd07e22557f9c7.wav",
+            "lang": "ZH",
+            "text": "阳光充足的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                91
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/0fab675ca03ac67f4d6a0a85c9eded7afc026181e814d802da4aa336e63abbdf.wav",
+            "lang": "EN",
+            "text": "hot",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                92
+            ]
+        },
+        {
+            "bytes": 80292,
+            "duration": 1.672,
+            "file": "audio/9785f7300980959c54c2d9928d0d9373d7f6fc8b38a0c0aedeb81e91543a693c.wav",
+            "lang": "ZH",
+            "text": "热的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                92
+            ]
+        },
+        {
+            "bytes": 49642,
+            "duration": 1.033,
+            "file": "audio/39bce34524f8ff6c7b27e680c5e776a7fc39853266bb3dc4918c3e5b50c13d55.wav",
+            "lang": "EN",
+            "text": "bad",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                93
+            ]
+        },
+        {
+            "bytes": 132120,
+            "duration": 2.752,
+            "file": "audio/f7dd10e9cac2a00664bde8ba839e574a722db58b66c5da7c021192162b3e9b0a.wav",
+            "lang": "ZH",
+            "text": "令人不快的；坏的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                93
+            ]
+        },
+        {
+            "bytes": 53542,
+            "duration": 1.115,
+            "file": "audio/fc4e132d33c34e53420c29aca480fbd7f36988e3f48b528008f85623292f37e2.wav",
+            "lang": "EN",
+            "text": "cold",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                94
+            ]
+        },
+        {
+            "bytes": 91996,
+            "duration": 1.916,
+            "file": "audio/c275391d577d4e6e94aaa883ca155cdf37a0459f64d90db8e8b09b6f4d18e138.wav",
+            "lang": "ZH",
+            "text": "冷的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                94
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/374fb690e7e6fbd6bb4a3bf87451fced31d8cb9c9baf32819c429fac1a9bd7bf.wav",
+            "lang": "EN",
+            "text": "windy",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                95
+            ]
+        },
+        {
+            "bytes": 99240,
+            "duration": 2.067,
+            "file": "audio/08437e0a2b8035263b6d4860d2810af41a2d717c70da86f428dcf2ac93289524.wav",
+            "lang": "ZH",
+            "text": "多风的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                95
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/bfe397f04cd2ae246086df241c7d7cc8905e0d2338ee49de4cf7e9d3d061a6d8.wav",
+            "lang": "EN",
+            "text": "cloudy",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                96
+            ]
+        },
+        {
+            "bytes": 103140,
+            "duration": 2.148,
+            "file": "audio/df6f63ca9fcb0b057b821fad53b42117445bc7a45c24ae5ddf380676f1aed417.wav",
+            "lang": "ZH",
+            "text": "多云的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                96
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/63b6103d00a23c08f854d893fc36741062ec728995c0073884b0e09daa7f94bd.wav",
+            "lang": "EN",
+            "text": "rainy",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                97
+            ]
+        },
+        {
+            "bytes": 101468,
+            "duration": 2.113,
+            "file": "audio/f33ce83de26b05eb84f67bb4a5ed28913922b7bc9305ecf0463c024863310341.wav",
+            "lang": "ZH",
+            "text": "阴雨的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                97
+            ]
+        },
+        {
+            "bytes": 64688,
+            "duration": 1.347,
+            "file": "audio/95a8ec2832d8c016fc8c5762bcc7887cd2bc4dba75a57fa3b69b60f18b36ec95.wav",
+            "lang": "EN",
+            "text": "snowy",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                98
+            ]
+        },
+        {
+            "bytes": 99240,
+            "duration": 2.067,
+            "file": "audio/495d9a62ce2c5cfaad6e20767e8bd7fc5c7b6a6a30111348d7f54f0c51447d20.wav",
+            "lang": "ZH",
+            "text": "多雪的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                98
+            ]
+        },
+        {
+            "bytes": 53542,
+            "duration": 1.115,
+            "file": "audio/1123e37ba8360ab3a8778fd592122f429f3caa11976d3b330147c32467edc6bf.wav",
+            "lang": "EN",
+            "text": "cool",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                99
+            ]
+        },
+        {
+            "bytes": 107042,
+            "duration": 2.229,
+            "file": "audio/ca77594888c2585e24c3d316cf8379d1199a9194e589546f8d47329836df370c.wav",
+            "lang": "ZH",
+            "text": "凉爽的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                99
+            ]
+        },
+        {
+            "bytes": 53542,
+            "duration": 1.115,
+            "file": "audio/41d8560aa6ecc638e1cd295168b5ab45af30f6b518e595485e3c9f5e062a8920.wav",
+            "lang": "EN",
+            "text": "warm",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                100
+            ]
+        },
+        {
+            "bytes": 89766,
+            "duration": 1.869,
+            "file": "audio/ca2f999525f236ef24557261196d9b96343cfbe73f57e2ea02c88564e866e6d3.wav",
+            "lang": "ZH",
+            "text": "温暖的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                100
+            ]
+        },
+        {
+            "bytes": 64688,
+            "duration": 1.347,
+            "file": "audio/48300ea78c02dd4c3ed871c052523808112133065f7376e5d243f3d1b92fc7e3.wav",
+            "lang": "EN",
+            "text": "tomorrow",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                101
+            ]
+        },
+        {
+            "bytes": 95896,
+            "duration": 1.997,
+            "file": "audio/3ea9d05846344ec598e5371a91a4ea6958deb24d3b62a2ab0a2f7b5d28e39641.wav",
+            "lang": "ZH",
+            "text": "在明天",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                101
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/1a8d0785bd7be1464b26c9e320a450a650ef92342ca025754d32c8dc95044006.wav",
+            "lang": "EN",
+            "text": "rain",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                102
+            ]
+        },
+        {
+            "bytes": 85864,
+            "duration": 1.788,
+            "file": "audio/8d9001368640bb5607a3c39a1a2995f9531b7ced8c04d4cc6e622ce6d144513d.wav",
+            "lang": "ZH",
+            "text": "下雨；雨",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                102
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/98395f821f296f0c7c7e1207a75233cd0fbfd5a1857354d9a2beafb7636e1db5.wav",
+            "lang": "EN",
+            "text": "closed",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                103
+            ]
+        },
+        {
+            "bytes": 85864,
+            "duration": 1.788,
+            "file": "audio/e23471c5b0baccf79e0f5286695345f2e2fd76d8010431eda34d2258a8c38bd7.wav",
+            "lang": "ZH",
+            "text": "关闭的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                103
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/0c7532c9f7ae6f5a120a1f6fb36f3c576187422e3377c4c548a8a6b785636606.wav",
+            "lang": "EN",
+            "text": "film",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                104
+            ]
+        },
+        {
+            "bytes": 97568,
+            "duration": 2.032,
+            "file": "audio/74f3dc2cc4a45a5b29133b4f942327bcec7c017a10676ccb254a713384b409ef.wav",
+            "lang": "ZH",
+            "text": "电影",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                104
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/87e72e8228d21973e246a752e1efd7e82ada4fa59faf7c0963de930f9adaa5db.wav",
+            "lang": "EN",
+            "text": "idea",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                105
+            ]
+        },
+        {
+            "bytes": 107042,
+            "duration": 2.229,
+            "file": "audio/e4842841abdfd074466d71d1e1ecca8df58047e48362fe594568b29eada12189.wav",
+            "lang": "ZH",
+            "text": "想法；主意",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                105
+            ]
+        },
+        {
+            "bytes": 49642,
+            "duration": 1.033,
+            "file": "audio/151b8cdc80a8763a87a6408a0314f9dfd2de3c04183a270f251f2854770fe6b3.wav",
+            "lang": "EN",
+            "text": "fly",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                106
+            ]
+        },
+        {
+            "bytes": 129890,
+            "duration": 2.705,
+            "file": "audio/21d824474de8a796d619341b800e9e093e305f651e6467cb5e4bf8174912002e.wav",
+            "lang": "ZH",
+            "text": "操纵飞行器等；飞",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                106
+            ]
+        },
+        {
+            "bytes": 57444,
+            "duration": 1.196,
+            "file": "audio/04fb3eba19779a24b4a3f093bbddbc1aab1455ab840128aeb2e41f22d5522f0f.wav",
+            "lang": "EN",
+            "text": "kite",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                107
+            ]
+        },
+        {
+            "bytes": 80292,
+            "duration": 1.672,
+            "file": "audio/a1c81e68d959bb79786a8c2469e81c31eaa35492e005cc73a5265d3c3402ded0.wav",
+            "lang": "ZH",
+            "text": "风筝",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                107
+            ]
+        },
+        {
+            "bytes": 70818,
+            "duration": 1.474,
+            "file": "audio/adf9b7ffcebcbb4716acf7f78540bdbdddb8f90b1b0563ecfa4afbebb96e505c.wav",
+            "lang": "EN",
+            "text": "snowman",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                108
+            ]
+        },
+        {
+            "bytes": 105370,
+            "duration": 2.194,
+            "file": "audio/941fb7793326c35ce6aa13c314041fe6b1471064dfc13366c8b700e3fe811303.wav",
+            "lang": "ZH",
+            "text": "雪人",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                108
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/32f5387c8113c400b4e2e1da4a7cba2c93d71de9980ae49edd763d5373cf2a5b.wav",
+            "lang": "EN",
+            "text": "fun",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                109
+            ]
+        },
+        {
+            "bytes": 93666,
+            "duration": 1.95,
+            "file": "audio/f01d6903e9dbc3d89eb7ce71b0225b106ede853d91293d76ea340cf046ceeab6.wav",
+            "lang": "ZH",
+            "text": "享乐；乐趣",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                109
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/337952205ddb48048641ac0597291e7fc8da47907a280efcd9825d3d24670eb5.wav",
+            "lang": "EN",
+            "text": "their",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                110
+            ]
+        },
+        {
+            "bytes": 143822,
+            "duration": 2.995,
+            "file": "audio/3302d8ce9f6e5685a8f7420658d49aa45629d0a537bc43dd8364fc15fd7d519e.wav",
+            "lang": "ZH",
+            "text": "他们的；她们的；它们的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                110
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/c013a7f4895450d6a21273444c5f19cb9ffe99014855bf5a9fb3e7b5cb3576a8.wav",
+            "lang": "EN",
+            "text": "swim",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                111
+            ]
+        },
+        {
+            "bytes": 88094,
+            "duration": 1.834,
+            "file": "audio/175df0a1ab7b097a9442ded7f5207cb851207c3627f585f8550157bdfa11a6e6.wav",
+            "lang": "ZH",
+            "text": "游泳",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                111
+            ]
+        },
+        {
+            "bytes": 63016,
+            "duration": 1.312,
+            "file": "audio/3c4f6f91595358ac494300b13a1d99230f9c39da90410d25df3984fb634d2062.wav",
+            "lang": "EN",
+            "text": "Sydney",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                112
+            ]
+        },
+        {
+            "bytes": 88094,
+            "duration": 1.834,
+            "file": "audio/665b64c565b371b1ab95fcf988540191b2d656ea16eecc218fb9cdcfe810fdc2.wav",
+            "lang": "ZH",
+            "text": "悉尼",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                112
+            ]
+        },
+        {
+            "bytes": 89766,
+            "duration": 1.869,
+            "file": "audio/4dfecf76c6bb6fabfd5dcbb362a01e5875908e2302841a150f75a9155900db2e.wav",
+            "lang": "EN",
+            "text": "go to the library",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                113
+            ]
+        },
+        {
+            "bytes": 120416,
+            "duration": 2.508,
+            "file": "audio/bb1c0c804e3844753beb4cb3f2f01441aa6e019d7e2a38782d58e48938833718.wav",
+            "lang": "ZH",
+            "text": "去图书馆",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                113
+            ]
+        },
+        {
+            "bytes": 114844,
+            "duration": 2.392,
+            "file": "audio/1bedadd095d180448d3da85a51ce2c64fc43d9a61730c0ed8121d5976ebed716.wav",
+            "lang": "EN",
+            "text": "play basketball in the park",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                114
+            ]
+        },
+        {
+            "bytes": 162770,
+            "duration": 3.39,
+            "file": "audio/d73bdcbaa1ea317c8b7c3c4030d6bfa89db918a5b76fa6871d1b3b2fdddabf74.wav",
+            "lang": "ZH",
+            "text": "在公园里打篮球",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                114
+            ]
+        },
+        {
+            "bytes": 93666,
+            "duration": 1.95,
+            "file": "audio/92d63a0ace84e5625ca70840b64d21137675d57599625a6cb01fb9842a6a23d1.wav",
+            "lang": "EN",
+            "text": "swim in the pool",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                115
+            ]
+        },
+        {
+            "bytes": 157196,
+            "duration": 3.274,
+            "file": "audio/e0e3bdcb25104a08d4b73f99f5855f15d9a0416ab3a560e7b33ce5efe4857483.wav",
+            "lang": "ZH",
+            "text": "在游泳池里游泳",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                115
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/f157e9c963cd943d6d71068a4e82a3b1bfaa0313980168bf71e02ab7a7e8399f.wav",
+            "lang": "EN",
+            "text": "whose",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                116
+            ]
+        },
+        {
+            "bytes": 89766,
+            "duration": 1.869,
+            "file": "audio/be24d857d0043f5b8c072d16022ba65bcad9fe5f7f51e58926664f06f94df694.wav",
+            "lang": "ZH",
+            "text": "谁的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                116
+            ]
+        },
+        {
+            "bytes": 63016,
+            "duration": 1.312,
+            "file": "audio/3532b5ae661c9b33a91900eda04c0bca82a3ac3d4d0072f6bf6977f2952c4547.wav",
+            "lang": "EN",
+            "text": "sweater",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                117
+            ]
+        },
+        {
+            "bytes": 93666,
+            "duration": 1.95,
+            "file": "audio/304f033f7b73978467c2844a85bd42a6fec15d3da639f956a35a17146ec83650.wav",
+            "lang": "ZH",
+            "text": "毛衣",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                117
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/a02a10206a4e52c1b2cf827dcabd15a7fff6562d917fd224c9ce45f5214c583a.wav",
+            "lang": "EN",
+            "text": "sock",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                118
+            ]
+        },
+        {
+            "bytes": 72490,
+            "duration": 1.509,
+            "file": "audio/95015698a07f1a220b11bcf3678a4d42e7fd1029986cce059d887eb6e5775c03.wav",
+            "lang": "ZH",
+            "text": "短袜",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                118
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/cefc6c1c2de4efe863fac488531c322639a6a06b86f8fc6a4090ad3a69c73191.wav",
+            "lang": "EN",
+            "text": "mine",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                119
+            ]
+        },
+        {
+            "bytes": 81964,
+            "duration": 1.707,
+            "file": "audio/dabae059f415529db2d15264ecf43123e7a6d68b65888aef00c07732198d679a.wav",
+            "lang": "ZH",
+            "text": "我的",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                119
+            ]
+        },
+        {
+            "bytes": 53542,
+            "duration": 1.115,
+            "file": "audio/e5e77a1d42b95b337c2307c0b53cb88bdf106c72bdc9a0cdff74f5be6c814018.wav",
+            "lang": "EN",
+            "text": "wear",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                120
+            ]
+        },
+        {
+            "bytes": 84194,
+            "duration": 1.753,
+            "file": "audio/391ed4ed6feb1a5bf1bc8bb9847495ff3eea6db7e295585f1eacb6b53a18a38c.wav",
+            "lang": "ZH",
+            "text": "穿；戴",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                120
+            ]
+        },
+        {
+            "bytes": 57444,
+            "duration": 1.196,
+            "file": "audio/21938c9b565f0ffb0c073e9d2901a5e8f5a2f15773a0db2ff7cfdfba952eeee2.wav",
+            "lang": "EN",
+            "text": "shirt",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                121
+            ]
+        },
+        {
+            "bytes": 85864,
+            "duration": 1.788,
+            "file": "audio/342e02cc576fdc54f6ffa4ffc8d5a36012feaaa0145e5edf9b7be32c4d716977.wav",
+            "lang": "ZH",
+            "text": "衬衫",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                121
+            ]
+        },
+        {
+            "bytes": 57444,
+            "duration": 1.196,
+            "file": "audio/9c3974de24a13d004cfc60c739d1d4d994fcd0fa04b8dcbf1ac894844e7d89b2.wav",
+            "lang": "EN",
+            "text": "coat",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                122
+            ]
+        },
+        {
+            "bytes": 109270,
+            "duration": 2.276,
+            "file": "audio/0295d98355a9f251d7539c24fe3b7cd744b2fe3f0d0af04c900031e34539705b.wav",
+            "lang": "ZH",
+            "text": "大衣；外套",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                122
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/f4601d810e0e9581f036dfe2acd7959b5b30edc1fe00ceb0ae0982919ebd19d7.wav",
+            "lang": "EN",
+            "text": "dress",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                123
+            ]
+        },
+        {
+            "bytes": 109270,
+            "duration": 2.276,
+            "file": "audio/8434cc2c4b3da0a0a156c554aedb593294e8a4cf42a40ed634d7f33fac2417ce.wav",
+            "lang": "ZH",
+            "text": "连衣裙",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                123
+            ]
+        },
+        {
+            "bytes": 55214,
+            "duration": 1.149,
+            "file": "audio/de8d9b63166bba59c7e60423d845fed5e3c10aa5479c2872b849961a611a279a.wav",
+            "lang": "EN",
+            "text": "which",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                124
+            ]
+        },
+        {
+            "bytes": 120416,
+            "duration": 2.508,
+            "file": "audio/0dcabd885400d0182ee8c4c711dc1ebb23868b7b07c4846d3c60e003bb4e63ae.wav",
+            "lang": "ZH",
+            "text": "哪一个；哪一些",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                124
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/8673bfacb987e4a099b93c07d59c7fd3532c673ed56d35c23a052db9dd3820a0.wav",
+            "lang": "EN",
+            "text": "season",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                125
+            ]
+        },
+        {
+            "bytes": 93666,
+            "duration": 1.95,
+            "file": "audio/aa0dea449da375e06936d917eb7d748c6b8a2747e2b47448f6e3bf18c7ea35f0.wav",
+            "lang": "ZH",
+            "text": "季节",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                125
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/56fbeded4c0f0cae73f41de2d13d4836a219a061ac4e592174e89e7bb5569483.wav",
+            "lang": "EN",
+            "text": "winter",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                126
+            ]
+        },
+        {
+            "bytes": 91996,
+            "duration": 1.916,
+            "file": "audio/046d6d67d352b9f481b83aedcff2d14c7ae27f3f4c7ad97c8f8ff8e7d11483e8.wav",
+            "lang": "ZH",
+            "text": "冬天",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                126
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/cd0df0b90c64dd4a4f1a0dcc301988d875859c783089ecb39e44b7f30d853da3.wav",
+            "lang": "EN",
+            "text": "snow",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                127
+            ]
+        },
+        {
+            "bytes": 109270,
+            "duration": 2.276,
+            "file": "audio/2ba52d51109d8207dcc9b32a812d210337335c98de923b96bd16578a0e7600b1.wav",
+            "lang": "ZH",
+            "text": "下雪；雪",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                127
+            ]
+        },
+        {
+            "bytes": 70818,
+            "duration": 1.474,
+            "file": "audio/b6eda22dbb3acb770247726645a5d29ce9dd4c6a611ca06eaae3cf11ab212401.wav",
+            "lang": "EN",
+            "text": "get together",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                128
+            ]
+        },
+        {
+            "bytes": 103140,
+            "duration": 2.148,
+            "file": "audio/4e1d17440b143b39b0ce22331f943b7233ce2556a78814fd27a19ea071997411.wav",
+            "lang": "ZH",
+            "text": "聚会",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                128
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/b4a132e1481c0584f7c4c14444ee06e68a06dd1d9f998d1a25ca28c88c40e659.wav",
+            "lang": "EN",
+            "text": "spring",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                129
+            ]
+        },
+        {
+            "bytes": 97568,
+            "duration": 2.032,
+            "file": "audio/81403d304ed1d51d6976b86159bc9504f22a98495e4351acb9b82617695a8bef.wav",
+            "lang": "ZH",
+            "text": "春天",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                129
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/3f318a26845c259ab11f13c665589eaf3c93cbb6443e5b675d8f45a8fba3fd4e.wav",
+            "lang": "EN",
+            "text": "summer",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                130
+            ]
+        },
+        {
+            "bytes": 89766,
+            "duration": 1.869,
+            "file": "audio/fc3969aa4c02e488d9a139884e5512ab97f3ae10f3de5b0c1e2665aae13d0cc4.wav",
+            "lang": "ZH",
+            "text": "夏天",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                130
+            ]
+        },
+        {
+            "bytes": 59116,
+            "duration": 1.231,
+            "file": "audio/434790a5810026d422bb5e72d113ad493a64bad6d3844d71745ec2bbec6f9879.wav",
+            "lang": "EN",
+            "text": "autumn",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                131
+            ]
+        },
+        {
+            "bytes": 97568,
+            "duration": 2.032,
+            "file": "audio/30770e207c8a6a22ffdc85bca44521a0fb28b79628ea675b623a635bbe522533.wav",
+            "lang": "ZH",
+            "text": "秋天",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                131
+            ]
+        },
+        {
+            "bytes": 70818,
+            "duration": 1.474,
+            "file": "audio/ceae8936b5bccd08873466d104cac7d17e39634e6fa30d070419fb383b8849fc.wav",
+            "lang": "EN",
+            "text": "T-shirt",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                132
+            ]
+        },
+        {
+            "bytes": 103140,
+            "duration": 2.148,
+            "file": "audio/f4eebb908e403a9d29190bc7830a3a4e59fb04cb35ac1a297094d69a0d267a3e.wav",
+            "lang": "ZH",
+            "text": "T恤衫",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                132
+            ]
+        },
+        {
+            "bytes": 51314,
+            "duration": 1.068,
+            "file": "audio/a9e8472a5421a30147039c2c75f7b57696008509b2603a41a4f812c0a75f1c5b.wav",
+            "lang": "EN",
+            "text": "fall",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                133
+            ]
+        },
+        {
+            "bytes": 85864,
+            "duration": 1.788,
+            "file": "audio/7a9e9ebbef0add875d05f5dcff81b8109a9f3ff1313857b99b7f11d212932dea.wav",
+            "lang": "ZH",
+            "text": "落下",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                133
+            ]
+        },
+        {
+            "bytes": 53542,
+            "duration": 1.115,
+            "file": "audio/88bb76caa04098d70491e775c613e440843a00148155a1b54926272483c8c777.wav",
+            "lang": "EN",
+            "text": "leaf",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                134
+            ]
+        },
+        {
+            "bytes": 78620,
+            "duration": 1.637,
+            "file": "audio/09cc2da5d626a48c23460dda7e7b01f48011cfec5860f4d876b611fd0dbc3b09.wav",
+            "lang": "ZH",
+            "text": "叶",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                134
+            ]
+        },
+        {
+            "bytes": 53542,
+            "duration": 1.115,
+            "file": "audio/b7a6163864f6ffc4ab610db9634d5ff2f532d11bb965876afc4e46e1bfed5184.wav",
+            "lang": "EN",
+            "text": "glove",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                135
+            ]
+        },
+        {
+            "bytes": 91996,
+            "duration": 1.916,
+            "file": "audio/870b9db76a2896fa9ece35db26d8620510f88305dd4a8158056485fd0cf26a75.wav",
+            "lang": "ZH",
+            "text": "手套",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                135
+            ]
+        },
+        {
+            "bytes": 53542,
+            "duration": 1.115,
+            "file": "audio/2f8a0410b4efa1cc74654bd9adfa7f250920e1ec083acce732e51db0ff750c48.wav",
+            "lang": "EN",
+            "text": "then",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                136
+            ]
+        },
+        {
+            "bytes": 137692,
+            "duration": 2.868,
+            "file": "audio/6f6ae9e2dff5c3a41e4a7720fea2ae13732699d7dca297a26cabc175c3a6e546.wav",
+            "lang": "ZH",
+            "text": "然后；那时",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                136
+            ]
+        },
+        {
+            "bytes": 80292,
+            "duration": 1.672,
+            "file": "audio/53261ee757fb8407c582245a7f475e3a1ff68a62b712fc114e201548835c26a9.wav",
+            "lang": "EN",
+            "text": "wear a sweater",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                137
+            ]
+        },
+        {
+            "bytes": 105370,
+            "duration": 2.194,
+            "file": "audio/f041b3f3cfa9f05976d46f0d038d372551d543cf01d46b2a326322addd1311bc.wav",
+            "lang": "ZH",
+            "text": "穿毛衣",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                137
+            ]
+        },
+        {
+            "bytes": 74720,
+            "duration": 1.556,
+            "file": "audio/63933144d38c3381cbe6a956063d6678af20578ab2411d6f5d37f6d4ee01d609.wav",
+            "lang": "EN",
+            "text": "wear a coat",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                138
+            ]
+        },
+        {
+            "bytes": 109270,
+            "duration": 2.276,
+            "file": "audio/39f6bbe483d82564a82ad891fc44379dc067cfbd182c904041189ed3a76f6e39.wav",
+            "lang": "ZH",
+            "text": "穿外套",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                138
+            ]
+        },
+        {
+            "bytes": 101468,
+            "duration": 2.113,
+            "file": "audio/1fd5a87a63e08a291cf12071ad4a724737168b0a5d7bc16145f3461d5d0eff42.wav",
+            "lang": "EN",
+            "text": "enjoy mooncakes",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                139
+            ]
+        },
+        {
+            "bytes": 101468,
+            "duration": 2.113,
+            "file": "audio/303c0a5dc40b3ac4d83384fbf7e38c74b0ca84f2ce1fa7381850cba2da365a50.wav",
+            "lang": "ZH",
+            "text": "吃月饼",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                139
+            ]
+        },
+        {
+            "bytes": 95896,
+            "duration": 1.997,
+            "file": "audio/a7b0ba6f572de5898e26e0e2abe8f433529159e9931b76520db8f01c73846755.wav",
+            "lang": "EN",
+            "text": "many festivals",
+            "voice": "girl_english_gentle",
+            "word_indexes": [
+                140
+            ]
+        },
+        {
+            "bytes": 112614,
+            "duration": 2.345,
+            "file": "audio/dd0dc485970c292575653db26bf974375ae2e7eaac4611432c27f2cdd0b9683c.wav",
+            "lang": "ZH",
+            "text": "许多节日",
+            "voice": "man_tingli_school_kaoshi",
+            "word_indexes": [
+                140
+            ]
+        }
+    ],
+    "generated_at": "2026-12-28T15:52:20Z",
+    "source_title": "人教PEP英语 四年级上册 单词默写",
+    "speed": 1,
+    "version": 1,
+    "voices": {
+        "EN": "girl_english_gentle",
+        "ZH": "man_tingli_school_kaoshi"
+    },
+    "word_count": 140
+}
