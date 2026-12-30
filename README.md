@@ -182,14 +182,14 @@ Start-Process .\build\windows-release\EnglishDictation.exe -ArgumentList '--self
 3. 用 `windeployqt --release --no-translations` 部署 Qt DLL、平台插件和样式插件；
 4. 把 MSVC 运行库 DLL（`vcruntime140.dll`、`msvcp140.dll` 等）直接复制进发行目录，不需要管理员安装 `vc_redist`；
 5. 对部署目录里的 `EnglishDictation.exe --self-test` 做自检；
-6. 生成 `dist\EnglishDictation-1.1.1-windows-x64\` 和 `dist\EnglishDictation-1.1.1-windows-x64.zip`（内含 `README.txt`）。
+6. 生成 `dist\EnglishDictation-1.1.2-windows-x64\` 和 `dist\EnglishDictation-1.1.2-windows-x64.zip`（内含 `README.txt`）。
 
-`package_msi.ps1` 用 `heat`/`candle`/`light` 生成 `dist\EnglishDictation-1.1.1-windows-x64.msi`：
+`package_msi.ps1` 用 `heat`/`candle`/`light` 生成 `dist\EnglishDictation-1.1.2-windows-x64.msi`：
 
 - per-user 安装（`InstallScope="perUser"`），默认安装到 `%LOCALAPPDATA%\Programs\EnglishDictation`，无需管理员权限；
 - 创建桌面与开始菜单快捷方式，产品信息带图标和帮助链接；卸载时清理安装目录及快捷方式；
 - 使用同一个 UpgradeCode，支持后续版本升级；
-- 安装/卸载冒烟：`msiexec /i dist\EnglishDictation-1.1.1-windows-x64.msi /qn`，`msiexec /x dist\EnglishDictation-1.1.1-windows-x64.msi /qn`。
+- 安装/卸载冒烟：`msiexec /i dist\EnglishDictation-1.1.2-windows-x64.msi /qn`，`msiexec /x dist\EnglishDictation-1.1.2-windows-x64.msi /qn`。
 
 Windows 音频后端使用系统自带的 `winmm`（`PlaySoundW` 异步播放 WAV，按 WAV 头计算时长触发播放完成，`stop()` 立即停止），不需要额外部署 Qt Multimedia 或编解码器。播放前 `AudioPlayer::materializeAudioFile()` 会把内置 `:/audio/...` 资源复制到 `%LOCALAPPDATA%\hintcnuie\EnglishDictation\cache\playable-audio`（随 Qt 缓存目录）再播放，修复了此前把 qrc 路径直接传给 `PlaySoundW` 导致无声的问题。macOS 仍使用 `/usr/bin/afplay`，同样先释放资源文件。
 
@@ -338,4 +338,5 @@ EnglishDictation/
 
 - v1.0.0：首版，macOS Universal（Intel + Apple Silicon）。
 - v1.1.0：内置 140 词 / 277 段离线语音，无网关可完整听写；支持从 NAS 服务注册页自动发现 TTS Gateway；设置里可配置 NAS 注册页与可选网关地址，自定义音色/网关失败自动回退内置语音。macOS DMG：`dist/EnglishDictation-1.1.0-macOS-universal.dmg`；Windows x64 免安装 zip：`dist/EnglishDictation-1.1.0-windows-x64.zip`。
-- v1.1.1：修复 Windows/macOS 内置 qrc 资源路径直接交给播放器导致的无声 bug（播放前释放为真实缓存文件）；设置新增「使用 TTS Gateway 重新生成语音」选项与一键重新生成全部 277 段语音（进度/停止/缓存/保存后生效）；新增 per-user MSI 安装包 `dist/EnglishDictation-1.1.1-windows-x64.msi` 与 ZIP `dist/EnglishDictation-1.1.1-windows-x64.zip`。
+- v1.1.2：设置界面「重新生成全部语音」按钮改用与「测试连接并刷新音色」一致的 `secondaryBtn` 样式，鼠标悬停时呈淡蓝色变化；版本更新为 1.1.2（`dist\EnglishDictation-1.1.2-windows-x64.msi` / `.zip`）。
+- v1.1.1：修复 Windows/macOS 内置 qrc 资源路径直接交给播放器导致的无声 bug（播放前释放为真实缓存文件）；设置新增「使用 TTS Gateway 重新生成语音」选项与一键重新生成全部 277 段语音（进度/停止/缓存/保存后生效）；新增 per-user MSI 安装包 `dist/EnglishDictation-1.1.2-windows-x64.msi` 与 ZIP `dist/EnglishDictation-1.1.2-windows-x64.zip`。

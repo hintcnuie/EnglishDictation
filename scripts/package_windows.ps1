@@ -1,7 +1,7 @@
 # 构建、测试并打包 EnglishDictation Windows x64 版本。
 # 产物：dist\EnglishDictation-<version>-windows-x64\ 与同名 .zip（以及 .msi）
 param(
-    [string]$Version = '1.1.1',
+    [string]$Version = '1.1.2',
     [string]$QtDir = 'C:\Qt\6.8.3\msvc2022_64'
 )
 

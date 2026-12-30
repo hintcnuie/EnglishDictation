@@ -100,7 +100,8 @@ SettingsDialog::SettingsDialog(const QString &gatewayUrl, const QString &registr
     auto *regenRow = new QHBoxLayout();
     regenRow->setSpacing(10);
     regenBtn_ = new QPushButton(QStringLiteral("重新生成全部语音"), this);
-    regenBtn_->setObjectName(QStringLiteral("regenerateAllBtn"));
+    // 与「测试连接并刷新音色」使用同一套 secondaryBtn 样式（含鼠标悬停淡蓝色）。
+    regenBtn_->setObjectName(QStringLiteral("secondaryBtn"));
     regenProgress_ = new QProgressBar(this);
     regenProgress_->setObjectName(QStringLiteral("regenerateProgress"));
     regenProgress_->setRange(0, 0);

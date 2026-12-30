@@ -1,7 +1,7 @@
 # 将已经打包好的 Windows 发行目录制作成可安装的 MSI（WiX Toolset 3.14，per-user 安装，无需管理员权限）。
 # 产物：dist\EnglishDictation-<version>-windows-x64.msi
 param(
-    [string]$Version = '1.1.1',
+    [string]$Version = '1.1.2',
     [string]$PackageDir = '',
     [string]$WixDir = 'C:\dev\tools\wix314',
     [switch]$BuildPackage,

@@ -405,7 +405,7 @@ int main(int argc, char *argv[]) {
         dlg.show();
         QCoreApplication::processEvents();
         auto *regenCheck = dlg.findChild<QCheckBox *>(QStringLiteral("gatewayRegenerateCheck"));
-        auto *regenBtn = dlg.findChild<QPushButton *>(QStringLiteral("regenerateAllBtn"));
+        QPushButton *regenBtn = findButtonWithText(&dlg, QStringLiteral("重新生成全部语音"));
         auto *regenProgress = dlg.findChild<QProgressBar *>(QStringLiteral("regenerateProgress"));
         QPushButton *refresh = findButtonWithText(&dlg, QStringLiteral("测试连接并刷新音色"));
         CHECK(regenCheck != nullptr);
@@ -413,6 +413,8 @@ int main(int argc, char *argv[]) {
         CHECK(regenProgress != nullptr);
         CHECK(refresh != nullptr);
         if (regenCheck && regenBtn && regenProgress && refresh) {
+            CHECK_EQ(regenBtn->objectName(), QStringLiteral("secondaryBtn"));
+            CHECK_EQ(regenBtn->objectName(), refresh->objectName());
             CHECK_EQ(dlg.gatewayRegenerateEnabled(), false);
             refresh->click();
             CHECK(waitUntil([&]() { return refresh->isEnabled(); }, 3000));
