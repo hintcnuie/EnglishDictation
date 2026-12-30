@@ -71,6 +71,7 @@ private:
     QString resolvedEn_;
     QString resolvedZh_;
     bool gatewayConnected_ = false;
+    bool gatewayRegenerate_ = false;
     bool voicesLoading_ = false;
     bool dictationEnabled_ = false;
     QString bannerMessage_;

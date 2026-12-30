@@ -19,7 +19,7 @@ int main(int argc, char *argv[]) {
     QApplication app(argc, argv);
     QCoreApplication::setOrganizationName(QStringLiteral("hintcnuie"));
     QCoreApplication::setApplicationName(QStringLiteral("EnglishDictation"));
-    QCoreApplication::setApplicationVersion(QStringLiteral("1.1.0"));
+    QCoreApplication::setApplicationVersion(QStringLiteral("1.1.1"));
     QGuiApplication::setApplicationDisplayName(QStringLiteral("英语听写"));
 
     QCommandLineParser parser;

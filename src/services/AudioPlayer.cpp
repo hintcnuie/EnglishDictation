@@ -1,8 +1,11 @@
 #include "AudioPlayer.h"
 
+#include <QCryptographicHash>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
+#include <QSaveFile>
+#include <QStandardPaths>
 #include <QTimer>
 
 #include <cstring>
@@ -21,6 +24,40 @@
 #endif
 
 namespace yed {
+
+// 内置语音保存在 Qt 资源（:/audio/...）里，PlaySoundW / afplay 都只能读取真实文件。
+// 播放前把资源复制到本机缓存目录，返回真实文件路径；失败时返回空字符串。
+QString AudioPlayer::materializeAudioFile(const QString &wavPath, QString *error) {
+    if (!wavPath.startsWith(QStringLiteral(":/"))) return wavPath;
+    QFile src(wavPath);
+    if (!src.open(QIODevice::ReadOnly)) {
+        if (error) *error = QStringLiteral("无法读取内置语音资源：%1").arg(wavPath);
+        return {};
+    }
+    const QString baseDir = QStandardPaths::writableLocation(QStandardPaths::CacheLocation) +
+                            QStringLiteral("/playable-audio");
+    if (!QDir().mkpath(baseDir)) {
+        if (error) *error = QStringLiteral("无法创建语音缓存目录：%1").arg(baseDir);
+        return {};
+    }
+    const QByteArray hash = QCryptographicHash::hash(wavPath.toUtf8(), QCryptographicHash::Sha1).toHex();
+    const QString outPath = QDir(baseDir).filePath(QString::fromLatin1(hash) + QStringLiteral(".wav"));
+    const QFileInfo existing(outPath);
+    if (existing.exists() && existing.size() == src.size()) return outPath;
+
+    QSaveFile out(outPath);
+    if (!out.open(QIODevice::WriteOnly)) {
+        if (error) *error = QStringLiteral("无法写入语音缓存文件：%1").arg(outPath);
+        return {};
+    }
+    const QByteArray data = src.readAll();
+    if (data.isEmpty() || out.write(data) != data.size() || !out.commit()) {
+        out.cancelWriting();
+        if (error) *error = QStringLiteral("保存语音缓存失败：%1").arg(outPath);
+        return {};
+    }
+    return outPath;
+}
 
 #ifdef Q_OS_WIN
 namespace {
@@ -113,7 +150,7 @@ void AudioPlayer::stop() {
 
 void AudioPlayer::playFile(const QString &wavPath) {
     stop();
-    if (!QFileInfo::exists(wavPath)) {
+    if (!QFile::exists(wavPath)) {
         emit playbackFailed(QStringLiteral("语音文件不存在：%1").arg(wavPath));
         return;
     }
@@ -124,13 +161,21 @@ void AudioPlayer::playFile(const QString &wavPath) {
         });
         return;
     }
-#ifdef Q_OS_WIN
-    const qint64 durationMs = wavDurationMs(wavPath);
-    if (durationMs <= 0) {
-        emit playbackFailed(QStringLiteral("无法解析语音文件：%1").arg(wavPath));
+    QString materializeError;
+    const QString playablePath = materializeAudioFile(wavPath, &materializeError);
+    if (playablePath.isEmpty()) {
+        emit playbackFailed(materializeError.isEmpty()
+                                ? QStringLiteral("无法准备语音文件：%1").arg(wavPath)
+                                : materializeError);
         return;
     }
-    const QString nativePath = QDir::toNativeSeparators(QFileInfo(wavPath).absoluteFilePath());
+#ifdef Q_OS_WIN
+    const qint64 durationMs = wavDurationMs(playablePath);
+    if (durationMs <= 0) {
+        emit playbackFailed(QStringLiteral("无法解析语音文件：%1").arg(playablePath));
+        return;
+    }
+    const QString nativePath = QDir::toNativeSeparators(QFileInfo(playablePath).absoluteFilePath());
     if (!::PlaySoundW(reinterpret_cast<LPCWSTR>(nativePath.utf16()), nullptr,
                       SND_FILENAME | SND_ASYNC | SND_NODEFAULT)) {
         emit playbackFailed(QStringLiteral("无法播放语音：%1").arg(nativePath));
@@ -149,7 +194,7 @@ void AudioPlayer::playFile(const QString &wavPath) {
     auto *p = new QProcess(this);
     process_ = p;
     p->setProgram(QStringLiteral("/usr/bin/afplay"));
-    p->setArguments({wavPath});
+    p->setArguments({playablePath});
     p->setProcessChannelMode(QProcess::MergedChannels);
     connect(p, QOverload<int, QProcess::ExitStatus>::of(&QProcess::finished), this,
             [this, p](int exitCode, QProcess::ExitStatus status) {

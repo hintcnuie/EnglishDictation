@@ -140,6 +140,8 @@ MainWindow::MainWindow(const QString &settingsFilePath, QWidget *parent)
                        .toString();
     enVoiceSetting_ = settings_->value(QStringLiteral("englishVoice"), QStringLiteral("auto")).toString();
     zhVoiceSetting_ = settings_->value(QStringLiteral("chineseVoice"), QStringLiteral("auto")).toString();
+    gatewayRegenerate_ = settings_->value(QStringLiteral("gatewayRegenerate"), false).toBool();
+    tts_->setGatewayFirst(gatewayRegenerate_);
     const int pauseSec = std::clamp(settings_->value(QStringLiteral("pauseSeconds"), 15).toInt(),
                                     pauseSpin_->minimum(), pauseSpin_->maximum());
     if (pauseSpin_->value() != pauseSec) pauseSpin_->setValue(pauseSec);
@@ -589,15 +591,19 @@ void MainWindow::startAutoForCurrentUnit() {
 void MainWindow::openSettings() {
     if (ctrl_ && ctrl_->isActive()) ctrl_->stop();
     SettingsDialog dlg(gatewayUrl_, registryUrl_, voices_, enVoiceSetting_, zhVoiceSetting_, this);
+    dlg.setGatewayRegenerateEnabled(gatewayRegenerate_);
     if (dlg.exec() != QDialog::Accepted) return;
     gatewayUrl_ = dlg.gatewayUrl();
     registryUrl_ = dlg.registryUrl();
     enVoiceSetting_ = dlg.englishVoice();
     zhVoiceSetting_ = dlg.chineseVoice();
+    gatewayRegenerate_ = dlg.gatewayRegenerateEnabled();
+    tts_->setGatewayFirst(gatewayRegenerate_);
     settings_->setValue(QStringLiteral("gatewayUrl"), gatewayUrl_);
     settings_->setValue(QStringLiteral("registryUrl"), registryUrl_);
     settings_->setValue(QStringLiteral("englishVoice"), enVoiceSetting_);
     settings_->setValue(QStringLiteral("chineseVoice"), zhVoiceSetting_);
+    settings_->setValue(QStringLiteral("gatewayRegenerate"), gatewayRegenerate_);
     settings_->sync();
 
     bannerMessage_.clear();
@@ -701,6 +707,9 @@ void MainWindow::updateGatewayUi() {
     if (!resolvedEn_.isEmpty()) {
         tip += QStringLiteral("\n英语音色：%1").arg(resolvedEn_);
         tip += QStringLiteral("\n中文音色：%1").arg(resolvedZh_);
+    }
+    if (gatewayRegenerate_) {
+        tip += QStringLiteral("\n语音来源：使用 TTS Gateway 重新生成（本机缓存优先）");
     }
     if (bundledReady) {
         tip += QStringLiteral("\n内置离线语音：%1 段（英语：%2；中文：%3）")

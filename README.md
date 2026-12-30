@@ -29,7 +29,8 @@ Windows 主界面：
   - 读取 `/voices` 音色列表，自动选择名字含 `English`、`tingli` 的音色（详见下方「音色选择」）；
   - 合成结果按 `文本 + 音色 + 语言` 缓存在本地，缓存命中时秒开；自动听写停顿期间会预取下一个词的语音；
   - 自定义音色合成失败或断网时，自动回退到内置录音，保证听写不中断。
-- **设置**：右上角「设置」或点击顶部状态标签可配置 NAS 服务注册页、TTS Gateway 地址（可留空）、从 NAS 查找网关、测试连接、手动指定英语/中文音色；设置自动保存。
+- **设置**：右上角「设置」或点击顶部状态标签可配置 NAS 服务注册页、TTS Gateway 地址（可留空）、从 NAS 查找网关、测试连接、手动指定英语/中文音色、勾选「使用 TTS Gateway 重新生成语音」并一键重新生成全部 277 段语音；设置自动保存。
+- **可安装 MSI（Windows）**：`scripts/package_msi.ps1` 把发行目录封装成 per-user 安装包，双击后无需管理员权限即可安装到当前用户目录，并创建桌面与开始菜单快捷方式，支持标准卸载。
 
 ## 听写流程
 
@@ -57,10 +58,13 @@ Windows 主界面：
 - 资源位置：`resources/audio/*.wav`、`resources/audio/manifest.json`，通过 `audio.qrc` 编译进 App 和界面测试。
 - 固定录制音色：英语 `girl_english_gentle`、中文 `man_tingli_school_kaoshi`（即自动选择的默认音色）。
 - 播放优先级：
-  1. 请求音色与内置录制音色一致 → 直接播放内置录音；
-  2. 自定义音色 → 本地缓存命中则播放缓存，否则调用 TTS Gateway 合成并缓存；
-  3. 网关不可用或合成失败 → 自动回退到内置录音。
-- 变更词库后要重新录制（需要能访问 TTS Gateway，例如 Windows ROG 上的 `http://192.168.50.63:8080` 或 Mac Mini 的 `http://192.168.50.246:8080`）：
+  1. 设置中勾选了「使用 TTS Gateway 重新生成语音」时，跳过内置录音，优先播放 `tts-cache` 中已重新生成的缓存；缓存不存在则调用 TTS Gateway 生成并缓存，网关不可用或合成失败时仍回退到内置录音；
+  2. 未勾选时：请求音色与内置录制音色一致 → 直接播放内置录音；
+  3. 自定义音色 → 本地缓存命中则播放缓存，否则调用 TTS Gateway 合成并缓存；
+  4. 网关不可用或合成失败 → 自动回退到内置录音。
+- 设置里的「重新生成全部语音」会按 277 段清单顺序调用 `POST /tts` 强制重新生成（忽略已有缓存），界面显示进度并支持停止；全部成功后自动勾选重新生成选项，保存后生效。已生成的缓存保存在本机，之后可离线复播。
+- Qt 资源路径 `:/audio/...` 会先释放到本机缓存文件再交给 `afplay` / `PlaySoundW` 播放（两者都不能直接读取 qrc 资源路径）。
+- 变更词库后要重新录制（需要能访问 TTS Gateway，例如 Windows ROG 上的 `http://127.0.0.1:8080` 或 Mac Mini 的 `http://192.168.50.246:8080`）：
 
 ```bash
 # 编译预生成工具
@@ -164,19 +168,30 @@ Start-Process .\build\windows-release\EnglishDictation.exe -ArgumentList '--self
 ### Windows 打包
 
 ```powershell
+# 生成释放目录 + zip（同时运行全部测试）
 .\scripts\package_windows.ps1
+
+# 生成可安装 MSI（WiX Toolset 3.14；默认从 C:\dev\tools\wix314 查找）
+.\scripts\package_msi.ps1
 ```
 
-脚本会：
+`package_windows.ps1` 会：
 
-1. 配置并编译 `windows-release`（MSVC 2022 x64 + Qt 6.8.3，Ninja）；
-2. 运行全部 5 个测试；
+1. 配置并编译 `windows-release`（MSVC 2022 x64 + Qt 6.8.3，Ninja，单线程编译避免 qrc 音频资源内存峰值）；
+2. 运行全部 6 个测试；
 3. 用 `windeployqt --release --no-translations` 部署 Qt DLL、平台插件和样式插件；
 4. 把 MSVC 运行库 DLL（`vcruntime140.dll`、`msvcp140.dll` 等）直接复制进发行目录，不需要管理员安装 `vc_redist`；
 5. 对部署目录里的 `EnglishDictation.exe --self-test` 做自检；
-6. 生成 `dist\EnglishDictation-1.1.0-windows-x64\` 和 `dist\EnglishDictation-1.1.0-windows-x64.zip`（内含 `使用说明.txt`）。
+6. 生成 `dist\EnglishDictation-1.1.1-windows-x64\` 和 `dist\EnglishDictation-1.1.1-windows-x64.zip`（内含 `README.txt`）。
 
-Windows 音频后端使用系统自带的 `winmm`（`PlaySoundW` 异步播放 WAV，按 WAV 头计算时长触发播放完成，`stop()` 立即停止），不需要额外部署 Qt Multimedia 或编解码器。macOS 仍使用 `/usr/bin/afplay`。
+`package_msi.ps1` 用 `heat`/`candle`/`light` 生成 `dist\EnglishDictation-1.1.1-windows-x64.msi`：
+
+- per-user 安装（`InstallScope="perUser"`），默认安装到 `%LOCALAPPDATA%\Programs\EnglishDictation`，无需管理员权限；
+- 创建桌面与开始菜单快捷方式，产品信息带图标和帮助链接；卸载时清理安装目录及快捷方式；
+- 使用同一个 UpgradeCode，支持后续版本升级；
+- 安装/卸载冒烟：`msiexec /i dist\EnglishDictation-1.1.1-windows-x64.msi /qn`，`msiexec /x dist\EnglishDictation-1.1.1-windows-x64.msi /qn`。
+
+Windows 音频后端使用系统自带的 `winmm`（`PlaySoundW` 异步播放 WAV，按 WAV 头计算时长触发播放完成，`stop()` 立即停止），不需要额外部署 Qt Multimedia 或编解码器。播放前 `AudioPlayer::materializeAudioFile()` 会把内置 `:/audio/...` 资源复制到 `%LOCALAPPDATA%\hintcnuie\EnglishDictation\cache\playable-audio`（随 Qt 缓存目录）再播放，修复了此前把 qrc 路径直接传给 `PlaySoundW` 导致无声的问题。macOS 仍使用 `/usr/bin/afplay`，同样先释放资源文件。
 
 ## 构建（macOS / CLion）
 
@@ -221,15 +236,16 @@ ctest --test-dir build/macos-debug --output-on-failure
 ctest --test-dir build/macos-debug --output-on-failure
 ```
 
-当前共 5 个测试可执行文件，在 macOS（Universal / Intel macOS 12）和 Windows x64（MSVC 2022 + Qt 6.8.3）上均全部通过：
+当前共 6 个测试可执行文件，在 Windows x64（MSVC 2022 + Qt 6.8.3）上全部通过：
 
 | 测试 | 覆盖内容 |
 | --- | --- |
 | `yed_core_tests` | 6 单元 / 140 词词库数量、顺序、单元标题；朗读文本清洗；音色解析与优先级；听写四步顺序；无音色时的错误处理；NAS 注册表解析与 URL 归一化 |
 | `yed_tts_client_tests` | 本地 mock TTS 网关：自动发现 `/health`、经 NAS 注册页 `/api/services.php` 发现网关、读取 `/voices`、`POST /tts` 参数、WAV 校验与缓存命中、网关报错信息 |
 | `yed_dictation_flow_tests` | 用 mock 网关 + 测试音频后端跑完整控制器流程：自动听写两词的 11 个阶段顺序（英1→英2→中1→中2→停顿→下一词）、手动点播不跳词、切换/停止、停顿中暂停继续、朗读中暂停后从英语第 1 遍重启 |
-| `yed_ui_smoke_tests` | 离屏 Qt Widgets 界面：内置语音立即可用且自动听写不请求网关、无任何网关配置时仍可自动听写、暂停/继续/停止、切换单元、手动点播、设置对话框刷新音色与保存 |
+| `yed_ui_smoke_tests` | 离屏 Qt Widgets 界面：内置语音立即可用且自动听写不请求网关、无任何网关配置时仍可自动听写、暂停/继续/停止、切换单元、手动点播、设置对话框刷新音色与保存；勾选重新生成语音后走网关请求、设置里一键重新生成全部 277 段语音并自动勾选保存 |
 | `yed_offline_audio_tests` | 校验 140 词 / 277 段内置 WAV 清单、每个词 EN/ZH 资源都存在且为合法 WAV；无网关时 `TtsClient` 直接返回内置录音、自定义音色回退内置录音；无网关下控制器完整跑完两词自动听写 |
+| `yed_audio_player_tests` | 内置 `:/audio/...` 资源释放为真实 WAV 文件并可被播放器读取；设置 `YED_TEST_REAL_AUDIO=1` 时用真实音频设备验证 `PlaySoundW` 能播放完成、播放中可立即停止 |
 
 测试专用：`YED_AUDIO_FAKE=1` 时 `AudioPlayer` 不调用 `afplay`，而是在 5 ms 后模拟播放完成；`YED_CACHE_DIR` 可把语音缓存重定向到临时目录；生产运行不会设置这些变量。
 
@@ -282,9 +298,13 @@ EnglishDictation/
 │   ├── icon.png / AppIcon.icns / AppIcon.ico
 │   └── windows_app.rc         # Windows EXE 图标与版本信息
 ├── resources.qrc
+├── installer/
+│   ├── Product.wxs.in         # WiX MSI 模板（WiX 3.14）
+│   └── License.rtf            # 安装界面许可协议
 ├── scripts/
 │   ├── package_macos.sh       # Universal 构建 + macdeployqt + 签名 + DMG
 │   ├── package_windows.ps1    # MSVC 构建 + 测试 + windeployqt + VC 运行库 + zip
+│   ├── package_msi.ps1        # 用 WiX 生成 per-user MSI 安装包
 │   └── windows_env.ps1        # 加载 Visual Studio 2022 x64 + Windows SDK 环境
 ├── tools/
 │   └── prefetch_audio.cpp     # 调 TTS Gateway 预生成语音、manifest.json、audio.qrc
@@ -307,6 +327,7 @@ EnglishDictation/
 │   ├── test_tts_client.cpp
 │   ├── test_dictation_flow.cpp
 │   ├── test_offline_audio.cpp
+│   ├── test_audio_player.cpp
 │   └── test_ui_smoke.cpp
 └── docs/
     ├── screenshot.png          # macOS 界面截图
@@ -317,3 +338,4 @@ EnglishDictation/
 
 - v1.0.0：首版，macOS Universal（Intel + Apple Silicon）。
 - v1.1.0：内置 140 词 / 277 段离线语音，无网关可完整听写；支持从 NAS 服务注册页自动发现 TTS Gateway；设置里可配置 NAS 注册页与可选网关地址，自定义音色/网关失败自动回退内置语音。macOS DMG：`dist/EnglishDictation-1.1.0-macOS-universal.dmg`；Windows x64 免安装 zip：`dist/EnglishDictation-1.1.0-windows-x64.zip`。
+- v1.1.1：修复 Windows/macOS 内置 qrc 资源路径直接交给播放器导致的无声 bug（播放前释放为真实缓存文件）；设置新增「使用 TTS Gateway 重新生成语音」选项与一键重新生成全部 277 段语音（进度/停止/缓存/保存后生效）；新增 per-user MSI 安装包 `dist/EnglishDictation-1.1.1-windows-x64.msi` 与 ZIP `dist/EnglishDictation-1.1.1-windows-x64.zip`。

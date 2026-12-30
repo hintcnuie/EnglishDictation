@@ -1,10 +1,12 @@
 #include <QApplication>
 #include <QByteArray>
+#include <QCheckBox>
 #include <QComboBox>
 #include <QDialog>
 #include <QElapsedTimer>
 #include <QFile>
 #include <QLabel>
+#include <QProgressBar>
 #include <QPushButton>
 #include <QSettings>
 #include <QSpinBox>
@@ -337,6 +339,35 @@ int main(int argc, char *argv[]) {
         offWin.close();
     }
 
+    // 4.6) 设置 gatewayRegenerate=true 且无缓存时，即使默认音色也改为向网关请求语音
+    {
+        const QString gatewaySettings = tmp.path() + QStringLiteral("/gateway-settings.ini");
+        QSettings gs(gatewaySettings, QSettings::IniFormat);
+        gs.setValue(QStringLiteral("gatewayUrl"), gw.baseUrl());
+        gs.setValue(QStringLiteral("registryUrl"), QString());
+        gs.setValue(QStringLiteral("selectedUnit"), 0);
+        gs.setValue(QStringLiteral("pauseSeconds"), 1);
+        gs.setValue(QStringLiteral("englishVoice"), QStringLiteral("auto"));
+        gs.setValue(QStringLiteral("chineseVoice"), QStringLiteral("auto"));
+        gs.setValue(QStringLiteral("gatewayRegenerate"), true);
+        gs.sync();
+        const int before = gw.ttsRequests;
+        yed::MainWindow gwin(gatewaySettings);
+        gwin.show();
+        QCoreApplication::processEvents();
+        QPushButton *gAuto = findUnitAutoButton(&gwin, 1);
+        CHECK(gAuto != nullptr);
+        if (gAuto) {
+            CHECK(waitUntil([&]() { return gAuto->isEnabled(); }, 6000));
+            gAuto->click();
+            CHECK(waitUntil([&]() { return gw.ttsRequests > before; }, 4000));
+            QPushButton *gStop = findButtonWithText(&gwin, QStringLiteral("停止"));
+            CHECK(gStop != nullptr);
+            if (gStop) gStop->click();
+        }
+        gwin.close();
+    }
+
     // 5) 设置对话框：刷新音色、自动选择结果、保存
     {
         yed::SettingsDialog dlg(gw.baseUrl(), QStringLiteral("http://192.168.50.60"), {},
@@ -364,6 +395,45 @@ int main(int argc, char *argv[]) {
             CHECK(enCombo->findData(QStringLiteral("man_tingli_school_kaoshi")) >= 0);
             save->click();
             CHECK_EQ(dlg.result(), int(QDialog::Accepted));
+        }
+    }
+
+    // 6) 设置对话框：使用 TTS Gateway 重新生成全部 277 段语音
+    {
+        yed::SettingsDialog dlg(gw.baseUrl(), QStringLiteral("http://192.168.50.60"), {},
+                                QStringLiteral("auto"), QStringLiteral("auto"));
+        dlg.show();
+        QCoreApplication::processEvents();
+        auto *regenCheck = dlg.findChild<QCheckBox *>(QStringLiteral("gatewayRegenerateCheck"));
+        auto *regenBtn = dlg.findChild<QPushButton *>(QStringLiteral("regenerateAllBtn"));
+        auto *regenProgress = dlg.findChild<QProgressBar *>(QStringLiteral("regenerateProgress"));
+        QPushButton *refresh = findButtonWithText(&dlg, QStringLiteral("测试连接并刷新音色"));
+        CHECK(regenCheck != nullptr);
+        CHECK(regenBtn != nullptr);
+        CHECK(regenProgress != nullptr);
+        CHECK(refresh != nullptr);
+        if (regenCheck && regenBtn && regenProgress && refresh) {
+            CHECK_EQ(dlg.gatewayRegenerateEnabled(), false);
+            refresh->click();
+            CHECK(waitUntil([&]() { return refresh->isEnabled(); }, 3000));
+            const int before = gw.ttsRequests;
+            regenBtn->click();
+            CHECK(waitUntil([&]() {
+                return regenBtn->text().contains(QStringLiteral("重新生成全部语音")) &&
+                       regenProgress->maximum() == 277 && regenProgress->value() == 277;
+            }, 20000));
+            CHECK_EQ(gw.ttsRequests - before, 277);
+            CHECK_EQ(regenProgress->maximum(), 277);
+            CHECK_EQ(regenProgress->value(), 277);
+            CHECK_EQ(regenCheck->isChecked(), true);
+            CHECK_EQ(dlg.gatewayRegenerateEnabled(), true);
+            CHECK_EQ(regenBtn->text(), QStringLiteral("重新生成全部语音"));
+            QPushButton *save = findButtonWithText(&dlg, QStringLiteral("保存并应用"));
+            CHECK(save != nullptr);
+            if (save) {
+                save->click();
+                CHECK_EQ(dlg.result(), int(QDialog::Accepted));
+            }
         }
     }
 

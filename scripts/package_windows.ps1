@@ -1,7 +1,7 @@
 # 构建、测试并打包 EnglishDictation Windows x64 版本。
-# 产物：dist\EnglishDictation-<version>-windows-x64\ 与同名 .zip
+# 产物：dist\EnglishDictation-<version>-windows-x64\ 与同名 .zip（以及 .msi）
 param(
-    [string]$Version = '1.1.0',
+    [string]$Version = '1.1.1',
     [string]$QtDir = 'C:\Qt\6.8.3\msvc2022_64'
 )
 
@@ -48,7 +48,7 @@ Write-Host '== 1/5 配置 Release 构建'
 Run-Checked $cmake @('--preset', 'windows-release') 'CMake 配置'
 
 Write-Host '== 2/5 编译'
-Run-Checked $cmake @('--build', '--preset', 'windows-release') '编译'
+Run-Checked $cmake @('--build', '--preset', 'windows-release', '--parallel', '1') '编译'
 
 Write-Host '== 3/5 运行测试'
 Run-Checked $ctest @('--preset', 'windows-release') '单元测试'
@@ -88,16 +88,18 @@ $vcRedistExe = Join-Path $packageDir 'vc_redist.x64.exe'
 if (Test-Path -LiteralPath $vcRedistExe) { Remove-Item -Force -LiteralPath $vcRedistExe }
 
 $readmeText = @"
-EnglishDictation 1.1.0（Windows 64 位）使用说明
+EnglishDictation $Version（Windows 64 位）使用说明
 
 1. 解压整个文件夹后，双击 EnglishDictation.exe 即可运行，无需安装 Qt 或 Python。
+   也可以使用同目录的英文 .msi 安装包安装到当前用户目录并创建桌面/开始菜单快捷方式。
 2. 已内置 6 个单元、140 个单词、277 段离线语音，不联网、不启动 TTS Gateway 也能完整听写。
 3. 在左侧选择单元，点击「听写」按顺序自动听写，或点击任意中文词条单独听写。
    每个单词先读 2 遍英语，再读 2 遍中文意思，然后停顿 15 秒（可在 1-60 秒之间调整）。
 4. 设置里可以填写 NAS 服务注册页和可选的 TTS Gateway 地址、更换音色；不填写时会直接使用内置语音。
+   也可以勾选「使用 TTS Gateway 重新生成语音」，或点击「重新生成全部语音」用网关生成并缓存 277 段语音。
 5. 如果 Windows 提示“已保护你的电脑”，点击“更多信息 -> 仍要运行”即可。
 "@
-Set-Content -LiteralPath (Join-Path $packageDir '使用说明.txt') -Value $readmeText -Encoding UTF8
+Set-Content -LiteralPath (Join-Path $packageDir 'README.txt') -Value $readmeText -Encoding UTF8
 
 Write-Host '== 5/5 运行部署包自检并压缩'
 # 用部署目录里的独立 DLL 运行自检，确认不依赖开发机 Qt 环境。

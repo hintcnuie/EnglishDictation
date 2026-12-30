@@ -2,8 +2,16 @@
 
 #include <QHash>
 #include <QString>
+#include <QVector>
 
 namespace yed {
+
+struct BundledClip {
+    QString text;
+    QString lang;
+    QString voice;
+    QString file;
+};
 
 // 读取打包进 Qt 资源的内置离线语音（:/audio/manifest.json 与 WAV 文件）。
 // 内置语音按“语言 + 朗读文本”索引，使用打包时固定的 English / tingli 音色录制。
@@ -24,6 +32,9 @@ public:
     // 任意音色都可回退到内置录音（网关不可用或自定义音色合成失败时使用）。
     QString wavForAnyVoice(const QString &text, const QString &lang) const;
 
+    // 清单中的全部唯一语音片段（EN/ZH 共 277 段），用于经 TTS Gateway 批量重新生成。
+    const QVector<BundledClip> &clips() const { return clips_; }
+
 private:
     BundledAudio();
     static QString key(const QString &lang, const QString &text);
@@ -31,6 +42,7 @@ private:
 
     QHash<QString, QString> exact_;
     QHash<QString, QString> any_;
+    QVector<BundledClip> clips_;
     QString enVoice_;
     QString zhVoice_;
     int wordCount_ = 0;

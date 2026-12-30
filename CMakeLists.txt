@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.25)
 
-project(EnglishDictation VERSION 1.1.0 LANGUAGES CXX)
+project(EnglishDictation VERSION 1.1.1 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -150,5 +150,14 @@ if(YED_BUILD_TESTS)
         target_compile_definitions(yed_offline_audio_tests PRIVATE YED_SOURCE_DIR="${CMAKE_CURRENT_SOURCE_DIR}")
         add_test(NAME yed_offline_audio_tests COMMAND yed_offline_audio_tests)
         set_tests_properties(yed_offline_audio_tests PROPERTIES TIMEOUT 30)
+
+        add_executable(yed_audio_player_tests
+            tests/test_audio_player.cpp
+            ${YED_AUDIO_QRC}
+        )
+        target_include_directories(yed_audio_player_tests PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+        target_link_libraries(yed_audio_player_tests PRIVATE yed_services Qt6::Core Qt6::Network)
+        add_test(NAME yed_audio_player_tests COMMAND yed_audio_player_tests)
+        set_tests_properties(yed_audio_player_tests PROPERTIES TIMEOUT 30)
     endif()
 endif()

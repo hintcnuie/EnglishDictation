@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="*"
+           Name="EnglishDictation"
+           Language="1033"
+           Codepage="1252"
+           Version="@VERSION@"
+           Manufacturer="hintcnuie"
+           UpgradeCode="{7f4b8e2c-3a1d-4e1b-9b5a-2f0c6d8e9a11}">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perUser" Platform="x64" SummaryCodepage="1252" />
+    <MajorUpgrade DowngradeErrorMessage="A newer version of EnglishDictation is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+
+    <Icon Id="AppIcon.ico" SourceFile="@ICON_PATH@" />
+    <Property Id="ARPPRODUCTICON" Value="AppIcon.ico" />
+    <Property Id="ARPHELPLINK" Value="https://github.com/hintcnuie/EnglishDictation" />
+    <Property Id="WIXUI_INSTALLDIR" Value="INSTALLFOLDER" />
+    <WixVariable Id="WixUILicenseRtf" Value="@LICENSE_RTF@" />
+
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="LocalAppDataFolder">
+        <Directory Id="ProgramsFolder" Name="Programs">
+          <Directory Id="INSTALLFOLDER" Name="EnglishDictation" />
+        </Directory>
+      </Directory>
+      <Directory Id="ProgramMenuFolder">
+        <Directory Id="ApplicationProgramsFolder" Name="EnglishDictation" />
+      </Directory>
+      <Directory Id="DesktopFolder" Name="Desktop" />
+    </Directory>
+
+    <DirectoryRef Id="ApplicationProgramsFolder">
+      <Component Id="StartMenuShortcut" Guid="{3c6d8a1e-7b2f-4c5a-9d1e-6f8a2b4c7d91}">
+        <Shortcut Id="StartMenuShortcut"
+                  Name="EnglishDictation"
+                  Description="EnglishDictation - Grade 4 English Dictation"
+                  Target="[INSTALLFOLDER]EnglishDictation.exe"
+                  WorkingDirectory="INSTALLFOLDER"
+                  Icon="AppIcon.ico" />
+        <RemoveFolder Id="RemoveApplicationProgramsFolder" On="uninstall" />
+        <RegistryValue Root="HKCU" Key="Software\hintcnuie\EnglishDictation"
+                       Name="StartMenuShortcut" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+
+    <DirectoryRef Id="DesktopFolder">
+      <Component Id="DesktopShortcut" Guid="{5e9b2c47-4a8d-4f3b-8c6e-1d7f3a9b2c54}">
+        <Shortcut Id="DesktopShortcut"
+                  Name="EnglishDictation"
+                  Description="EnglishDictation - Grade 4 English Dictation"
+                  Target="[INSTALLFOLDER]EnglishDictation.exe"
+                  WorkingDirectory="INSTALLFOLDER"
+                  Icon="AppIcon.ico" />
+        <RegistryValue Root="HKCU" Key="Software\hintcnuie\EnglishDictation"
+                       Name="DesktopShortcut" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </DirectoryRef>
+
+    <Feature Id="ProductFeature" Title="EnglishDictation" Level="1">
+      <ComponentGroupRef Id="ProductFiles" />
+      <ComponentRef Id="StartMenuShortcut" />
+      <ComponentRef Id="DesktopShortcut" />
+    </Feature>
+
+    <UIRef Id="WixUI_InstallDir" />
+    <UIRef Id="WixUI_ErrorProgressText" />
+  </Product>
+</Wix>

@@ -38,6 +38,14 @@ BundledAudio::BundledAudio() {
 
         any_.insert(key(lang, text), file);
         exact_.insert(key(lang, text, voice), file);
+        bool duplicate = false;
+        for (const BundledClip &clip : clips_) {
+            if (clip.lang == lang && clip.text == text) {
+                duplicate = true;
+                break;
+            }
+        }
+        if (!duplicate) clips_.push_back(BundledClip{text, lang, voice, file});
     }
 }
 

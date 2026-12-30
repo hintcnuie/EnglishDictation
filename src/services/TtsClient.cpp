@@ -190,18 +190,23 @@ void TtsClient::fetchVoices() {
 }
 
 void TtsClient::synthesize(const QString &text, const QString &voice, const QString &lang,
-                           const QString &requestId) {
+                           const QString &requestId, bool forceGateway) {
     // 1) 内置离线语音优先：默认 English / tingli 音色直接播放打包好的录音，完全不依赖网关。
+    //    如果用户开启了“使用 TTS Gateway 重新生成语音”或正在强制重新生成，则跳过这一步。
     const BundledAudio &bundled = BundledAudio::instance();
-    const QString bundledExact = bundled.wavFor(text, lang, voice);
-    if (!bundledExact.isEmpty()) {
-        QTimer::singleShot(0, this, [this, requestId, bundledExact]() {
-            emit synthesisReady(requestId, bundledExact);
-        });
-        return;
+    const bool skipBundled = gatewayFirst_ || forceGateway;
+    if (!skipBundled) {
+        const QString bundledExact = bundled.wavFor(text, lang, voice);
+        if (!bundledExact.isEmpty()) {
+            QTimer::singleShot(0, this, [this, requestId, bundledExact]() {
+                emit synthesisReady(requestId, bundledExact);
+            });
+            return;
+        }
     }
-    // 任意音色都可回退的内置录音（自定义音色合成失败或离线时兜底）
-    const QString bundledFallback = bundled.wavForAnyVoice(text, lang);
+    // 任意音色都可回退的内置录音（自定义音色合成失败或离线时兜底）；强制重新生成时不回退。
+    const QString bundledFallback =
+        forceGateway ? QString() : bundled.wavForAnyVoice(text, lang);
 
     if (baseUrl_.isEmpty()) {
         if (!bundledFallback.isEmpty()) {
@@ -231,7 +236,7 @@ void TtsClient::synthesize(const QString &text, const QString &voice, const QStr
     cacheDirEnsure();
     const QString path = cacheFileForKey(text, voice, lang);
     const QFileInfo fi(path);
-    if (fi.exists() && fi.size() > 44) {
+    if (!forceGateway && fi.exists() && fi.size() > 44) {
         QFile cached(path);
         if (cached.open(QIODevice::ReadOnly) && looksLikeWav(cached.read(12))) {
             QTimer::singleShot(0, this, [this, requestId, path]() {
